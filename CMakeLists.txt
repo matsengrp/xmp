@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.20)
-project(xmp LANGUAGES C)
+project(xmp LANGUAGES C CXX)
 
 if(NOT CMAKE_BUILD_TYPE AND NOT CMAKE_CONFIGURATION_TYPES)
   set(CMAKE_BUILD_TYPE Release CACHE STRING "Build type" FORCE)
@@ -8,6 +8,9 @@ endif()
 set(CMAKE_C_STANDARD 17)
 set(CMAKE_C_STANDARD_REQUIRED ON)
 set(CMAKE_C_EXTENSIONS OFF)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
 
 # ---------------------------------------------------------------------------
 # Compile-time switches, written into switches.h. The defaults are those of the
@@ -92,8 +95,40 @@ if(TARGETMULTI)
 endif()
 
 # ---------------------------------------------------------------------------
+# mms: the MinMax Squeeze, version 1.5. The file list is that of its 2006 Makefile.
+# ---------------------------------------------------------------------------
+add_executable(mms
+  mms/argList.cpp
+  mms/benefit.cpp
+  mms/fullPhylipAlignment.cpp
+  mms/minmaxSqueeze.cpp
+  mms/moveList.cpp
+  mms/neighbourList.cpp
+  mms/partition.cpp
+  mms/phylipAlignment.cpp
+  mms/subPhylipAlignment.cpp
+  mms/treeSiteList.cpp
+  mms/phylipTreeNode.cpp
+  mms/phylipTree.cpp
+  mms/distanceMatrix.cpp
+  mms/likelyGroupPartition.cpp
+  mms/treePartition.cpp
+  mms/pairSplitPartition.cpp
+  mms/filePartition.cpp
+  mms/partitionFactory.cpp
+  mms/partitionOptimiser.cpp
+  mms/outputLog.cpp
+  mms/utils.cpp
+)
+if(CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang")
+  target_compile_options(mms PRIVATE -Wall -Wextra)
+endif()
+
+# ---------------------------------------------------------------------------
 # Tests: the golden outputs in tests/golden.
 # ---------------------------------------------------------------------------
 enable_testing()
 add_test(NAME golden_xmp
   COMMAND ${CMAKE_CURRENT_SOURCE_DIR}/tests/run_golden.sh xmp $<TARGET_FILE:fastdnamp>)
+add_test(NAME golden_mms
+  COMMAND ${CMAKE_CURRENT_SOURCE_DIR}/tests/run_golden.sh mms $<TARGET_FILE:mms>)

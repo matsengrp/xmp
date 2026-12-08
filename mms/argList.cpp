@@ -1,3 +1,4 @@
+#include <cstring>
 #include <iostream>
 
 #include "argList.h"
@@ -423,7 +424,7 @@ string CArgList::readArgName_(const char *str, char separator)
 string CArgList::readArgValue_(const char *str, char separator)
 {
 	unsigned int i;
-	char *sepIndex = strchr(str, separator);
+	const char *sepIndex = strchr(str, separator);
 	string val;
 
 	if(sepIndex != NULL) {

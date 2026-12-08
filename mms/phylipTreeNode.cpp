@@ -8,6 +8,7 @@
  * changes from 1.0 - 1.1
  * now reads newick files with internal node names and branchlength data (ignored)
  *----------------------------------------------------------------------------*/
+#include <cstring>
 #include <stdlib.h>
 
 #include <iostream>

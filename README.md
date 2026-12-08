@@ -5,8 +5,7 @@ Exact maximum-parsimony (MP) tools for DNA alignments:
 - **`fastdnamp` (XMP)** is an exact branch-and-bound search for all most
   parsimonious trees. It works up to about 25–40 taxa, depending on the data.
 - **`mms`** computes the MinMax Squeeze, a lower bound on the MP score that
-  does not depend on a tree. *Its sources are not yet in this repository;
-  see [mms](#mms) below.*
+  does not depend on a tree.
 
 ## Lineage
 
@@ -32,13 +31,15 @@ Vincent Moulton:
 It applies the Partition Theorem of Hendy, Foulds and Penny (1980): the sum of
 the exact MP scores of the parts of any column partition is a lower bound on
 the MP score. `mms` version 1.5 (2006) is a C++ program. Its source headers
-name Glenn Conner as author, and one file names Tim White. Pierson et al.
+name Glenn Conner as author, and one file names Tim White. The mms sources
+carry no license statement. Pierson et al.
 (2006, <https://doi.org/10.1093/molbev/msl063>) used a rewritten, faster
 MinMax Squeeze program for 127 mtDNA genomes.
 
 ## Build and test
 
-You need CMake 3.20 or later, a C17 compiler and Python 3 (for the tests).
+You need CMake 3.20 or later, C17 and C++17 compilers, and Python 3 (for
+the tests).
 
 ```
 cmake -S . -B build
@@ -46,7 +47,7 @@ cmake --build build
 ctest --test-dir build
 ```
 
-This makes `build/fastdnamp`. CMake options:
+This makes `build/fastdnamp` and `build/mms`. CMake options for `fastdnamp`:
 
 | option | default | effect |
 |---|---|---|
@@ -78,10 +79,14 @@ Useful ones:
 
 ## mms
 
-The `mms` 1.5 sources are still in their original zip,
-`mms_1.5/mms 1.5.zip`, with no license file. They will be built here once the
-license question is settled. `tests/README.md` tells how to build them now.
-`docs/mms_help.htm` is the original help page.
+```
+mms alignment=x.phy [iterations=5] [nochanges=5] [seed=n] [tree=t.tre] ...
+```
+
+`docs/mms_help.htm` is the original help page and lists all arguments. The
+sources (`mms/`) are those of mms 1.5 (2006), with missing standard headers
+added and two functions that could return no value made to exit with an
+error.
 
 **mms reads `-` and every IUPAC code as its own state.** Its bound is
 therefore a bound on that scoring, not on the gaps-as-missing score of
@@ -99,6 +104,8 @@ columns. mms also rejects files with CRLF line endings.
   10 taxa. The result (16179) is still exact.
 - The FASTC and BASIC Fitch implementations in the code segfault, so the
   build uses only the 64-bit implementation (FASTC64).
+- `mms` with `tree=` ends with `Error: argument "upper" is not a string`
+  and exit status 1, after it has printed its results.
 - The MPI version has not been built or tested since 2010.
 - The Windows sources (`*_win.c`, SSE2 assembly) are kept but not built or
   tested.

@@ -1,7 +1,9 @@
+#include <algorithm>
 #include <iostream>
 #include <iomanip>
 #include <fstream>
 #include <numeric>
+#include <cstdlib>
 
 #include "phylipTree.h"
 #include "treeSiteList.h"
@@ -69,6 +71,9 @@ int CTreeSiteList::getSite(int index)
 	for (i = 0; i < siteCosts_.size(); ++i)
 		if(siteCosts_[i].index == index)
 			return siteCosts_[i].value;
+	log() << "Error: site not found in the tree site list.\n";
+	log().flushBuffer();
+	exit(1);
 }
 
 /**
@@ -83,6 +88,9 @@ int CTreeSiteList::getSiteAtPosition(int position)
 	for (i = 0; i < siteCosts_.size(); ++i)
 		if(siteCosts_[i].pos == position)
 			return siteCosts_[i].value;
+	log() << "Error: site not found in the tree site list.\n";
+	log().flushBuffer();
+	exit(1);
 }
 
 
