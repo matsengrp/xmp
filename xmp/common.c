@@ -6,6 +6,11 @@
 //#include <mem.h>
 #include <string.h>
 #include <assert.h>
+#ifdef _WIN32
+#include <process.h>		// getpid()
+#else	// not _WIN32
+#include <unistd.h>		// getpid()
+#endif	// not _WIN32
 #include "common.h"
 #include "seq.h"
 #include "yanbader.h"

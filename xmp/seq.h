@@ -55,14 +55,16 @@
 
 // We now have everything we need to define the macros.
 
-#define CHOSEN_FitchBases PASTE(FitchBases, FITCHSUFFIX1)
-#define CHOSEN_FitchBasesAndCompare PASTE(FitchBasesAndCompare, FITCHSUFFIX1)
+// Sequences are stored as unsigned char buffers, but each implementation reads them through
+// its own word type (uint32_t, uint64_t, ...).  The (void *) casts make that conversion explicit.
+#define CHOSEN_FitchBases(a, b, c, d) PASTE(FitchBases, FITCHSUFFIX1)((void *) (a), (void *) (b), (void *) (c), d)
+#define CHOSEN_FitchBasesAndCompare(a, b, c, d, e) PASTE(FitchBasesAndCompare, FITCHSUFFIX1)((void *) (a), (void *) (b), (void *) (c), (void *) (d), e)
 #ifdef STOPEARLY
-#define CHOSEN_FitchScoreWeight1(a, b, c, d) PASTE(FitchScoreWeight1, FITCHSUFFIX2)(a, b, c, d)
-#define CHOSEN_FitchScore(a, b, c, d, e) PASTE(FitchScore, FITCHSUFFIX3)(a, b, c, d, e)
+#define CHOSEN_FitchScoreWeight1(a, b, c, d) PASTE(FitchScoreWeight1, FITCHSUFFIX2)((void *) (a), (void *) (b), c, d)
+#define CHOSEN_FitchScore(a, b, c, d, e) PASTE(FitchScore, FITCHSUFFIX3)((void *) (a), (void *) (b), c, d, e)
 #else	// not STOPEARLY
-#define CHOSEN_FitchScoreWeight1(a, b, c, d) PASTE(FitchScoreWeight1, FITCHSUFFIX2)(a, b, c)
-#define CHOSEN_FitchScore(a, b, c, d, e) PASTE(FitchScore, FITCHSUFFIX3)(a, b, c, d)
+#define CHOSEN_FitchScoreWeight1(a, b, c, d) PASTE(FitchScoreWeight1, FITCHSUFFIX2)((void *) (a), (void *) (b), c)
+#define CHOSEN_FitchScore(a, b, c, d, e) PASTE(FitchScore, FITCHSUFFIX3)((void *) (a), (void *) (b), c, d)
 #endif	// not STOPEARLY
 
 

@@ -12,7 +12,7 @@
 #define ALIGNED_FREE(p) _aligned_free((p))
 #else	// not _MSC_VER
 #include <stdlib.h>
-#define ALIGNED_MALLOC(p, size) do { if (posix_memalign(&(p), BYTESPERBLOCK, (size))) assert(!"ALIGNED_MALLOC() failed!"); } while (0)
+#define ALIGNED_MALLOC(p, size) do { void *alignedMallocTmp_; if (posix_memalign(&alignedMallocTmp_, BYTESPERBLOCK, (size))) assert(!"ALIGNED_MALLOC() failed!"); (p) = alignedMallocTmp_; } while (0)
 #define ALIGNED_FREE(p) free((p))
 #endif	// not _MSC_VER
 #endif	// #include guard
