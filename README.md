@@ -1,93 +1,105 @@
 # xmp
 
-The XMP program from the 2011 Bioinformatics paper "Faster exact maximum parsimony search with XMP", by myself and Barbara Holland. Or at least I hope so -- this was resurrected from an old laptop after the original site http://www.massey.ac.nz/~wtwhite/xmp became unavailable.
+Exact maximum-parsimony (MP) tools for DNA alignments:
 
-I have dumped this here in the state I found it in, untouched since 2010, with just a few tweaks to persuade the serial (single-CPU) version to build and run on both Windows and Linux. The executable produced is named fastdnamp -- I don't recall now why it was renamed to (or from?) XMP, but if it was because some existing program already has that name, please let me know.
+- **`fastdnamp` (XMP)** is an exact branch-and-bound search for all most
+  parsimonious trees. It works up to about 25–40 taxa, depending on the data.
+- **`mms`** computes the MinMax Squeeze, a lower bound on the MP score that
+  does not depend on a tree. *Its sources are not yet in this repository;
+  see [mms](#mms) below.*
 
-There is also a parallel (multi-CPU) version that should in theory build in any environment that has an MPI implementation (there are [free implementations](https://en.wikipedia.org/wiki/Message_Passing_Interface#Official_implementations) for commodity PCs, and it once even worked nicely on a BlueGene/L supercomputer), but I haven't tried getting that to build myself since uploading here. That is probably going to be a nightmare, but if anyone makes progress on this, please let me know! Pull requests happily accepted.
+## Lineage
 
-Why does `Release` appear in different places for the Windows and Linux build instructions given below? See [here](https://stackoverflow.com/a/24470998/47984).
+**XMP** is by Will White and Barbara Holland:
 
-## Windows serial version build instructions
+> W. T. J. White and B. R. Holland (2011). Faster exact maximum parsimony
+> search with XMP. *Bioinformatics* 27:1359–1367.
+> <https://doi.org/10.1093/bioinformatics/btr147>
 
-You will need [CMake](https://cmake.org/) and a C compiler. I succeeded in using MSVC 2017, but other compilers (e.g., clang or MinGW) should work fine. If your choice of compiler lacks its own concept of Release/Debug project configurations, then the Linux build instructions may be more appropriate.
+Will White put the code on GitHub in 2020 (github.com/wtwhite/xmp), as it
+stood in 2010, with an MIT license. This repository is a fork of it and keeps
+its history. The two files used from his `useful_libs` library
+(github.com/wtwhite/useful_libs, MIT license) are in `third_party/useful_libs/`.
+`docs/xmp-dev-notes.txt` has his development notes.
 
-1. Clone this repo and the [useful_libs repo](https://github.com/wtwhite/useful_libs) as sibling directories:
+**The MinMax Squeeze** is by Barbara Holland, Katharina Huber, David Penny and
+Vincent Moulton:
 
-    ```
-    git clone git@github.com:wtwhite/xmp.git
-    git clone git@github.com:wtwhite/useful_libs.git
-    ```
+> B. R. Holland, K. T. Huber, D. Penny and V. Moulton (2005). The MinMax
+> Squeeze: guaranteeing a minimal tree for population data. *Molecular
+> Biology and Evolution* 22:235–242. <https://doi.org/10.1093/molbev/msi010>
 
-2. Build useful_libs:
+It applies the Partition Theorem of Hendy, Foulds and Penny (1980): the sum of
+the exact MP scores of the parts of any column partition is a lower bound on
+the MP score. `mms` version 1.5 (2006) is a C++ program. Its source headers
+name Glenn Conner as author, and one file names Tim White. Pierson et al.
+(2006, <https://doi.org/10.1093/molbev/msl063>) used a rewritten, faster
+MinMax Squeeze program for 127 mtDNA genomes.
 
-    Open a Command Prompt window that sets up the compiler environment variables. E.g., for MSVC 2017, there is a shortcut named "x64 Native Tools Command Prompt for VS 2017" that opens such a window. From this window, the compiler can be run with `cl`, etc.
-    
-    ```
-    cd useful_libs\source
-    mkdir build
-    cd build
-    cmake ..
-    cmake --build . --config Release
-    ```
+## Build and test
 
-    This should create `..\..\lib\useful.lib`.
+You need CMake 3.20 or later, a C17 compiler and Python 3 (for the tests).
 
-3. Build fastdnamp:
+```
+cmake -S . -B build
+cmake --build build
+ctest --test-dir build
+```
 
-    ```
-    cd ..\..\..\xmp\src
-    mkdir build
-    cd build
-    cmake ..
-    cmake --build . --config Release
-    ```
+This makes `build/fastdnamp`. CMake options:
 
-    This should create `fastdnamp.exe` in the `Release` subdirectory. Run this to see a(n incomplete) list of options.
+| option | default | effect |
+|---|---|---|
+| `DEBUG` | OFF | Print debugging output on stdout and stderr |
+| `MEASURE` | ON | Count operations and print statistics at the end of a run |
+| `TARGETMULTI` | OFF | Build the MPI parallel version (untested since 2010) |
 
-Change `--config Release` to `--config Debug` in the above to build the slower debug version instead.
+The tests compare the output with `tests/golden/`. These outputs come from
+the original 2010 sources. `tests/README.md` tells how they were made and
+checked against PAUP\*.
 
-## Linux serial version build instructions
+## Use
 
-You will need [CMake](https://cmake.org/), `make` and a C compiler.
+```
+fastdnamp [options] alignment.phy
+```
 
-1. Clone this repo and the [useful_libs repo](https://github.com/wtwhite/useful_libs) as sibling directories:
+The input is a PHYLIP DNA alignment. Gaps (`-`) count as missing data, and
+IUPAC ambiguity codes count as sets of bases. This is PAUP\*'s
+`GAPMODE=MISSING`. Run `fastdnamp` with no arguments to see the main options.
+Useful ones:
 
-    ```
-    git clone git@github.com:wtwhite/xmp.git
-    git clone git@github.com:wtwhite/useful_libs.git
-    ```
+- `-r` writes Newick trees, not NEXUS.
+- `-b <n>` sets an initial upper bound.
+- `--seed=<n>` fixes the random seed (0, the default, picks one).
+- `--updatesecs=<n>` sets the progress interval (0 turns it off).
 
-2. Build useful_libs:
+`fastdnamp` writes the file `restBound.txt` into the working directory.
 
-    ```
-    cd useful_libs/source
-    mkdir build
-    cd build
-    cmake -DCMAKE_BUILD_TYPE=Release ..
-    cmake --build .
-    ```
+## mms
 
-    This should create `../../lib/libuseful.a`.
+The `mms` 1.5 sources are still in their original zip,
+`mms_1.5/mms 1.5.zip`, with no license file. They will be built here once the
+license question is settled. `tests/README.md` tells how to build them now.
+`docs/mms_help.htm` is the original help page.
 
-3. Build fastdnamp:
-
-    ```
-    cd ..\..\..\xmp\src
-    mkdir build
-    cd build
-    cmake -DCMAKE_BUILD_TYPE=Release
-    cmake --build .
-    ```
-
-    This should create the executable `fastdnamp` in the `Release` subdirectory. Run this to see a(n incomplete) list of options.
-
-Change `CMAKE_BUILD_TYPE=Release` to `CMAKE_BUILD_TYPE=Debug` in the above to build the slower debug version instead.
+**mms reads `-` and every IUPAC code as its own state.** Its bound is
+therefore a bound on that scoring, not on the gaps-as-missing score of
+`fastdnamp` or PAUP\*. On `data/its/its10.phy`, mms gives 39, but the
+optimum with gaps as missing is 35. For a bound on the usual score, give mms
+only columns of A, C, G and T: `tests/strip_acgt.py` removes the other
+columns. mms also rejects files with CRLF line endings.
 
 ## Known issues
 
-* There is a crash bug (assertion failure) in the TBR method for finding initial upper bounds (UBs), which is enabled by default. Disable it by specifying `--tbr=N` on the command line. This is just one of several ways to obtain an initial UB; if the remaining options are not giving what you feel is a good enough bound, you can also specify an initial bound with `b <nn>`. If this turns out to be lower than the true MP score, the program will exit without finding any solutions.
-* Not all command-line options are listed when the program is run without options.
-* I have not attempted to build the parallel version since uploading this -- that will probably be tricky.
-* For some reason, CMake 3.11.0-rc3 on Windows detects my 64-bit compiler, OS and computer as 32-bit. If you know how to fix/override this, please let me know. CMake 3.5.1 on Linux correctly detects a 64-bit compiler.
-* The SSE2-optimized version only builds with MSVC on Windows. Porting this to other x86 environments is compiler-specific and probably a fair amount of work.
+- **The branch and bound does not start from the TBR tree's score.**
+  `fastdnamp` first builds a greedy tree and then improves it with TBR. On
+  `data/measure/mt-10.phy`, TBR finds a tree of length 16181, but the search
+  starts from the greedy tree's 16211. It then scores all 2,027,025 trees on
+  10 taxa. The result (16179) is still exact.
+- The FASTC and BASIC Fitch implementations in the code segfault, so the
+  build uses only the 64-bit implementation (FASTC64).
+- The MPI version has not been built or tested since 2010.
+- The Windows sources (`*_win.c`, SSE2 assembly) are kept but not built or
+  tested.
+- `fastdnamp` with no arguments does not list all its options.
