@@ -1,0 +1,82 @@
+
+generating starting partition using default algorithm...
+partition created: initial bound 60
+
+starting MinMax Squeeze
+=======================
+
+generating list of good moves...
+
+pass 1 of 5...
+	selected merge move from 47 possible moves: new bound - 61
+	selected merge move from 28 possible moves: new bound - 62
+	selected merge move from 26 possible moves: new bound - 63
+	selected merge move from 6 possible moves: new bound - 64
+	selected merge move from 2 possible moves: new bound - 65
+	selected merge move from 48 possible moves: new bound - 65
+	selected merge move from 32 possible moves: new bound - 65
+	selected merge move from 29 possible moves: new bound - 65
+	selected merge move from 28 possible moves: new bound - 65
+	selected merge move from 21 possible moves: new bound - 65
+bound: 65 new maximum!
+
+pass 2 of 5...
+	selected merge move from 47 possible moves: new bound - 61
+	selected merge move from 26 possible moves: new bound - 62
+	selected merge move from 8 possible moves: new bound - 63
+	selected merge move from 4 possible moves: new bound - 64
+	selected merge move from 2 possible moves: new bound - 65
+	selected merge move from 49 possible moves: new bound - 65
+	selected merge move from 48 possible moves: new bound - 65
+	selected merge move from 46 possible moves: new bound - 65
+	selected merge move from 45 possible moves: new bound - 65
+	selected merge move from 15 possible moves: new bound - 65
+bound: 65 (current maximum 65)
+
+pass 3 of 5...
+	selected merge move from 47 possible moves: new bound - 61
+	selected merge move from 26 possible moves: new bound - 62
+	selected merge move from 21 possible moves: new bound - 63
+	selected merge move from 18 possible moves: new bound - 64
+	selected merge move from 2 possible moves: new bound - 65
+	selected merge move from 50 possible moves: new bound - 65
+	selected merge move from 49 possible moves: new bound - 65
+	selected merge move from 47 possible moves: new bound - 65
+	selected oneElement move from 46 possible moves: new bound - 65
+	selected merge move from 94 possible moves: new bound - 65
+bound: 65 (current maximum 65)
+
+pass 4 of 5...
+	selected merge move from 47 possible moves: new bound - 61
+	selected merge move from 26 possible moves: new bound - 62
+	selected merge move from 8 possible moves: new bound - 63
+	selected merge move from 6 possible moves: new bound - 64
+	selected merge move from 4 possible moves: new bound - 65
+	selected merge move from 51 possible moves: new bound - 65
+	selected merge move from 50 possible moves: new bound - 65
+	selected oneElement move from 47 possible moves: new bound - 65
+	selected merge move from 96 possible moves: new bound - 65
+	selected merge move from 44 possible moves: new bound - 65
+bound: 65 (current maximum 65)
+
+pass 5 of 5...
+	selected merge move from 47 possible moves: new bound - 61
+	selected merge move from 26 possible moves: new bound - 62
+	selected merge move from 8 possible moves: new bound - 63
+	selected merge move from 4 possible moves: new bound - 64
+	selected merge move from 2 possible moves: new bound - 65
+	selected merge move from 51 possible moves: new bound - 65
+	selected merge move from 50 possible moves: new bound - 65
+	selected merge move from 35 possible moves: new bound - 65
+	selected merge move from 36 possible moves: new bound - 65
+	selected oneElement move from 35 possible moves: new bound - 65
+bound: 65 (current maximum 65)
+
+distribution of max bounds
+======================================
+
+	bound: 65 - frequency 1
+
+======================================
+
+MinMax Squeeze completed in 00:00:00

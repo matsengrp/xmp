@@ -10,36 +10,26 @@ set(CMAKE_C_STANDARD_REQUIRED ON)
 set(CMAKE_C_EXTENSIONS OFF)
 
 # ---------------------------------------------------------------------------
-# Compile-time switches, written into switches.h. The defaults reproduce the
-# configuration of the published program (see tests/README.md).
+# Compile-time switches, written into switches.h. The defaults are those of the
+# baseline build in tests/README.md, except DEBUG, which is now off. Both
+# settings of DEBUG give the same trees and scores.
 # ---------------------------------------------------------------------------
-set(XMP_FITCH "FASTC64" CACHE STRING "Fitch implementation: FASTC64, FASTC or BASIC")
-set_property(CACHE XMP_FITCH PROPERTY STRINGS FASTC64 FASTC BASIC)
-option(DEBUG "Print debugging output (fastdnamp prints it on stdout and stderr)" ON)
+option(DEBUG "Print debugging output on stdout and stderr" OFF)
 option(MEASURE "Count operations and print statistics at the end of a run" ON)
 option(STOPEARLY "Stop a Fitch computation as soon as the score exceeds the bound" ON)
 option(FASTWEIGHT1FITCH "Optimize Fitch computations for weight-1 columns" ON)
 option(WEIGHT1MULTIPLY "Sum weight-1 column scores with one multiply" ON)
 option(TARGETMULTI "Build the MPI parallel version (untested since 2010)" OFF)
 option(SYNCHRONOUSSENDS "MPI version: use synchronous sends (MPI_Issend)" OFF)
-set(SITESPERBYTE 2 CACHE STRING "Sites packed into one byte (1 or 2)")
 
+# The Fitch implementation is the 64-bit C one. The original code also has
+# FASTCFITCH and BASICFITCH variants. Both segfault on data/its/its10.phy, in
+# the original build as well, so they cannot be selected.
 set(BASICFITCH OFF)
 set(FASTCFITCH OFF)
-set(FASTC64FITCH OFF)
-if(XMP_FITCH STREQUAL "FASTC64")
-  set(FASTC64FITCH ON)
-  set(_default_block 8)
-elseif(XMP_FITCH STREQUAL "FASTC")
-  set(FASTCFITCH ON)
-  set(_default_block 4)
-elseif(XMP_FITCH STREQUAL "BASIC")
-  set(BASICFITCH ON)
-  set(_default_block 4)
-else()
-  message(FATAL_ERROR "XMP_FITCH must be FASTC64, FASTC or BASIC, not '${XMP_FITCH}'")
-endif()
-set(BYTESPERBLOCK ${_default_block} CACHE STRING "Bytes per block of packed sites")
+set(FASTC64FITCH ON)
+set(SITESPERBYTE 2)
+set(BYTESPERBLOCK 8)
 
 set(INLINE_KEYWORD inline)
 set(FASTCALL_KEYWORD "")
@@ -68,13 +58,11 @@ add_executable(fastdnamp
   xmp/maketempfile.c
   xmp/greedytree.c
   xmp/tbr.c
+  xmp/seq_b2_w8_fastc64.c
   xmp/timer_posix.c
   xmp/elapsedtime_posix.c
   third_party/useful_libs/procargs.c
 )
-if(FASTC64FITCH)
-  target_sources(fastdnamp PRIVATE xmp/seq_b2_w8_fastc64.c)
-endif()
 if(MEASURE)
   target_sources(fastdnamp PRIVATE xmp/measure.c)
 endif()
@@ -91,7 +79,10 @@ endif()
 target_compile_definitions(fastdnamp PRIVATE _DEFAULT_SOURCE)
 
 if(CMAKE_C_COMPILER_ID MATCHES "GNU|Clang")
-  target_compile_options(fastdnamp PRIVATE -Wall -Wextra)
+  # GCC 14 and later make these errors by default; make them errors everywhere.
+  target_compile_options(fastdnamp PRIVATE -Wall -Wextra
+    -Werror=incompatible-pointer-types -Werror=implicit-function-declaration
+    -Werror=int-conversion)
 endif()
 
 if(TARGETMULTI)

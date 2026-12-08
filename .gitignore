@@ -30,3 +30,10 @@
 *.exe
 *.out
 *.app
+
+# Build output and files fastdnamp writes into its working directory
+build/
+restBound.txt
+
+# Golden test outputs are tracked
+!tests/golden/**
