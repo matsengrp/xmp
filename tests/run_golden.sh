@@ -3,6 +3,7 @@
 # Usage: tests/run_golden.sh xmp <path to fastdnamp> [out-dir]
 # With out-dir, the outputs are kept there (use it to regenerate tests/golden).
 set -euo pipefail
+export LC_ALL=C  # sort order must not depend on the locale
 tool=$1
 bin=$(realpath "$2")
 here=$(cd "$(dirname "$0")" && pwd)
