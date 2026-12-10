@@ -1,13 +1,55 @@
-# xmp
+# xmp: exact parsimony with XMP and the MinMax Squeeze
 
-Exact maximum-parsimony (MP) tools for DNA alignments:
+This repository revives two exact maximum-parsimony (MP) programs for DNA
+alignments, both from Barbara Holland's group. They now build with current
+compilers, and tests show that they give the same output as the original
+code.
 
-- **`fastdnamp` (XMP)** is an exact branch-and-bound search for all most
-  parsimonious trees. It works up to about 25–40 taxa, depending on the data.
+- **`fastdnamp` (XMP)** finds all most parsimonious trees by branch and
+  bound. It works up to about 25–40 taxa, depending on the data.
 - **`mms`** computes the MinMax Squeeze, a lower bound on the MP score that
   does not depend on a tree.
 
-## Lineage
+The two programs bracket the MP score. Any tree gives an upper bound, and
+mms gives a lower bound. If the two bounds are equal, the tree is a most
+parsimonious tree.
+
+## What this fork is
+
+This is a fork of github.com/wtwhite/xmp, and it keeps that history. Will
+White put the XMP code there in 2020, as it stood in 2010, with an MIT
+license. He also fixed crashes in the TBR search and added the mms 1.5
+sources as a zip. `master` was that repository until this fork's first
+changes.
+
+The fork changes the build, not the algorithms:
+
+- One CMake build makes both programs. Before, XMP did not build with
+  GCC 14 or later, and the mms 1.5 Makefile failed for missing headers.
+- The source changes are only what the compilers need: pointer casts,
+  missing headers, and two mms functions that could return no value.
+  `git log` gives each change.
+- `tests/golden/` holds the output of the original code. `ctest` checks
+  that the current build gives the same output. `tests/README.md` tells how
+  the original code was built and how its output was checked.
+- CI builds with GCC 13, GCC 14 and Clang, and runs the tests.
+
+Not changed: the known bugs (see [Known issues](#known-issues)) and the code
+style. The Windows code is kept but not built. The MPI version builds only
+on request (`TARGETMULTI`) and has not been tested since 2010.
+
+## Layout
+
+| path | contents |
+|---|---|
+| `xmp/` | XMP sources (`fastdnamp`) |
+| `mms/` | mms 1.5 sources, with `mms/LICENSE` |
+| `third_party/useful_libs/` | two files from Will White's `useful_libs` |
+| `tests/` | golden outputs, the test script, a Fitch scorer |
+| `data/` | test alignments from the original repository |
+| `docs/` | Will White's development notes, his SPIN model of the MPI protocol, and the mms help page |
+
+## Lineage and license
 
 **XMP** is by Will White and Barbara Holland:
 
@@ -15,11 +57,8 @@ Exact maximum-parsimony (MP) tools for DNA alignments:
 > search with XMP. *Bioinformatics* 27:1359–1367.
 > <https://doi.org/10.1093/bioinformatics/btr147>
 
-Will White put the code on GitHub in 2020 (github.com/wtwhite/xmp), as it
-stood in 2010, with an MIT license. This repository is a fork of it and keeps
-its history. The two files used from his `useful_libs` library
-(github.com/wtwhite/useful_libs, MIT license) are in `third_party/useful_libs/`.
-`docs/xmp-dev-notes.txt` has his development notes.
+The XMP code has Will White's MIT license (`LICENSE`). The two files from
+`useful_libs` (github.com/wtwhite/useful_libs) also have an MIT license.
 
 **The MinMax Squeeze** is by Barbara Holland, Katharina Huber, David Penny and
 Vincent Moulton:
@@ -30,14 +69,15 @@ Vincent Moulton:
 
 It applies the Partition Theorem of Hendy, Foulds and Penny (1980): the sum of
 the exact MP scores of the parts of any column partition is a lower bound on
-the MP score. `mms` version 1.5 (2006) is a C++ program. Its source headers
-name Glenn Conner as author, and one file names Tim White. The original
-sources carry no license statement. Glenn Conner wrote `mms` as a summer
-student in Barbara Holland's group. On 2026-12-09 Barbara Holland agreed to
-the release of the updated code under the MIT license (`mms/LICENSE`). Glenn
-Conner could not be reached. Pierson et al.
-(2006, <https://doi.org/10.1093/molbev/msl063>) used a rewritten, faster
-MinMax Squeeze program for 127 mtDNA genomes.
+the MP score. Pierson et al. (2006, <https://doi.org/10.1093/molbev/msl063>)
+used a rewritten, faster MinMax Squeeze program for 127 mtDNA genomes.
+
+`mms` version 1.5 (2006) is a C++ program. Its source headers name Glenn
+Conner as author, and one file names Tim White. Glenn Conner wrote `mms` as
+a summer student in Barbara Holland's group. The original sources carry no
+license statement. On 2026-12-09 Barbara Holland agreed to the release of
+the updated code under the MIT license (`mms/LICENSE`). Glenn Conner could
+not be reached.
 
 ## Build and test
 
@@ -87,10 +127,7 @@ Useful ones:
 mms alignment=x.phy [iterations=5] [nochanges=5] [seed=n] [tree=t.tre] ...
 ```
 
-`docs/mms_help.htm` is the original help page and lists all arguments. The
-sources (`mms/`) are those of mms 1.5 (2006), with missing standard headers
-added and two functions that could return no value made to exit with an
-error.
+`docs/mms_help.htm` is the original help page and lists all arguments.
 
 **mms reads `-` and every IUPAC code as its own state.** Its bound is
 therefore a bound on that scoring, not on the gaps-as-missing score of
