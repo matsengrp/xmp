@@ -55,5 +55,6 @@ case $tool in
   *) echo "unknown tool: $tool" >&2; exit 2 ;;
 esac
 
-diff -r "$here/golden/$tool" "$out/$tool"
+# mms prints its wall-clock time ("completed in 00:00:00"); a slow runner differs there.
+diff -r -I 'completed in [0-9:]*$' "$here/golden/$tool" "$out/$tool"
 echo "golden $tool: all outputs match"
