@@ -20,6 +20,11 @@
   scratch directory, not the repo.
 - With `-DDEBUG=ON`, debug text goes to stdout, mixed with the trees.
 - The progress, bounds and "Found tree ... with score" lines go to stderr.
+- By default it lists every tied optimal tree, which can take hours on
+  data with many ties (a 17-sequence, 7-site part of the rotavirus
+  alignment did not finish in 10 min). `-m 1` keeps one tree and is still
+  exact (110 s there). With `-q` it prints no score: score the tree with
+  `tests/fitch.py`.
 
 ## mms
 
