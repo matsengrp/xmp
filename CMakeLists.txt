@@ -120,9 +120,6 @@ add_executable(mms
   mms/outputLog.cpp
   mms/utils.cpp
 )
-if(CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang")
-  target_compile_options(mms PRIVATE -Wall -Wextra)
-endif()
 
 # ---------------------------------------------------------------------------
 # Tests: the golden outputs in tests/golden.

@@ -5,8 +5,9 @@ as few changes as possible before any modernization. The current build must
 reproduce them:
 
 ```
-ctest --test-dir build                        # runs the next line
+ctest --test-dir build                        # runs the next two lines
 tests/run_golden.sh xmp build/fastdnamp
+tests/run_golden.sh mms build/mms
 ```
 
 ## How the original sources were built
@@ -37,23 +38,25 @@ Tested with GCC 13.3, CMake 4.3, and Ubuntu 24.04 on x86-64.
 
 ## What the golden outputs check
 
-`run_golden.sh` takes about 1 s for XMP. Two runs give identical output.
-`golden/xmp/` holds each input's sorted optimal trees and score.
-`golden/mms/` holds the full mms output with `seed=1`. These were made by
-`baseline/run.sh` at commit 90aafcb; the mms test will run once the mms
-sources are in the build.
+`run_golden.sh` takes about 1 s for XMP and 32 s for mms. Two runs give
+identical output. `golden/xmp/` holds each input's sorted optimal trees and
+score. `golden/mms/` holds the mms output with `seed=1`; for its36 it keeps
+the per-pass bounds and drops the per-move lines. These were made by
+`baseline/run.sh` at commit 90aafcb. The mms outputs depend on the
+sequence of glibc's `rand()`, so they do not match with another C library.
 
 | input | sites | XMP optimum | mms max lower bound |
 |---|---|---|---|
 | `data/quick_test/two_incompat_sites_of_weight_2.phy` | 4 | 6 | (mms rejects CRLF) |
-| `data/its/its10.phy` | 607 | 35 | 39 (gaps as states; see below) |
-| `data/its/its15.phy` | 607 | 57 | 65 (gaps as states; see below) |
+| `data/its/its10.phy` | 607 | 35 | 39 (gaps as states; see README.md, mms) |
+| `data/its/its15.phy` | 607 | 57 | 65 (gaps as states; see README.md, mms) |
 | `data/measure/mt-10.phy` | 10539 | 16179 | 12515 (not in `golden/`: slow) |
 | its10, ACGT-only columns | 597 | 31 | 31 |
 | its15, ACGT-only columns | 594 | 51 | 51 |
 
-An independent Fitch scorer (`fitch.py`, gaps as missing, IUPAC codes
-as sets) gives the score XMP reports for every output tree.
+`run_golden.sh` also checks that an independent Fitch scorer (`fitch.py`,
+gaps as missing, IUPAC codes as sets) gives every output tree the score XMP
+reports.
 
 ## Long runs (not in the tests)
 
@@ -82,17 +85,3 @@ clock seed. The distributions of the per-pass maximum bound agree instead:
 A χ² test of homogeneity gives χ² = 12.5, df = 10, p = 0.25. The tail counts
 are small, so treat this as a rough check.
 
-## Things to know before using these tools
-
-- **mms reads `-` and every IUPAC code as its own state.** On alignments with
-  gaps or ambiguity codes, its bound applies to that scoring, not to the
-  gaps-as-missing score from XMP or PAUP. That is why its10 gives 39 > 35.
-  Use ACGT-only alignments (`strip_acgt.py`), as Holland et al. (2005) did.
-- **mms rejects CRLF line endings** ("invalid character '' in alignment").
-- **mms with `tree=` always ends with exit status 1** and prints
-  `Error: argument "upper" is not a string`. log.txt ends with the same line.
-- **XMP writes debug text to stdout before the trees**, because the CMake
-  option `DEBUG` is on by default. `run.sh` keeps only the Newick trees.
-- **XMP does not pass the TBR tree's score to the branch and bound.** On
-  mt-10, TBR finds a tree of length 16181. The search starts from the greedy
-  tree's 16211 and scores all 2,027,025 trees on 10 taxa.

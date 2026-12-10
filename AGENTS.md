@@ -2,10 +2,11 @@
 
 ## Tests
 
-- `ctest --test-dir build` runs `golden_xmp` (about 1 s). On the `mms`
-  branch it also runs `golden_mms` (about 33 s).
+- `ctest --test-dir build` runs `golden_xmp` (about 1 s) and `golden_mms`
+  (about 32 s).
 - To regenerate the golden outputs:
-  `tests/run_golden.sh xmp build/fastdnamp tests/golden`.
+  `tests/run_golden.sh xmp build/fastdnamp tests/golden`, and the same with
+  `mms build/mms`.
 - `run_golden.sh` sorts trees with `LC_ALL=C`. A list sorted in another
   locale has a different line order and fails on CI.
 - `.gitignore` ignores `*.out` everywhere except `tests/golden/`. A new
@@ -28,5 +29,6 @@
   `tests/strip_acgt.py` for a bound on the gaps-as-missing score.
 - With `upper=` or `tree=` (which sets `upper`), it exits with status 1
   after printing its results (`argument "upper" is not a string`).
-- One pass on 4,000 variable sites and 243 taxa takes about 2.5 h; the
-  time grows as about (variable sites)^2.2.
+- One pass on 4,084 variable sites and 243 taxa (larch dengue_denv4) takes
+  2.6 h, and the time grows as about (variable sites)^2.2. Measurements:
+  `/fh/fast/matsen_e/matsen/xmp-mms-poc/2026-12-09/`.

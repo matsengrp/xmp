@@ -59,8 +59,9 @@ This makes `build/fastdnamp` and `build/mms`. CMake options for `fastdnamp`:
 | `TARGETMULTI` | OFF | Build the MPI parallel version (untested since 2010) |
 
 The tests compare the output with `tests/golden/`. These outputs come from
-the original 2010 sources. `tests/README.md` tells how they were made and
-checked against PAUP\*.
+the original 2010 and 2006 sources. `tests/README.md` tells how they were
+made and how they were checked with an independent Fitch scorer and, for
+one longer run, PAUP\*.
 
 ## Use
 
@@ -107,8 +108,8 @@ columns. mms also rejects files with CRLF line endings.
   10 taxa. The result (16179) is still exact.
 - The FASTC and BASIC Fitch implementations in the code segfault, so the
   build uses only the 64-bit implementation (FASTC64).
-- `mms` with `tree=` ends with `Error: argument "upper" is not a string`
-  and exit status 1, after it has printed its results.
+- `mms` with `upper=` or `tree=` ends with `Error: argument "upper" is not
+  a string` and exit status 1, after it has printed its results.
 - The MPI version has not been built or tested since 2010.
 - The Windows sources (`*_win.c`, SSE2 assembly) are kept but not built or
   tested.
