@@ -1,0 +1,349 @@
+
+generating starting partition using default algorithm...
+partition created: initial bound 47
+
+starting MinMax Squeeze
+=======================
+
+generating list of good moves...
+
+pass 1 of 20...
+	selected merge move from 21 possible moves: new bound - 48
+	selected merge move from 8 possible moves: new bound - 49
+	selected merge move from 4 possible moves: new bound - 50
+	selected merge move from 2 possible moves: new bound - 51
+	selected merge move from 41 possible moves: new bound - 51
+	selected merge move from 40 possible moves: new bound - 51
+	selected merge move from 39 possible moves: new bound - 51
+	selected merge move from 23 possible moves: new bound - 51
+	selected merge move from 19 possible moves: new bound - 51
+	selected merge move from 14 possible moves: new bound - 51
+	selected merge move from 13 possible moves: new bound - 51
+	selected merge move from 12 possible moves: new bound - 51
+	selected merge move from 3 possible moves: new bound - 51
+	selected merge move from 1 possible moves: new bound - 51
+bound: 51 new maximum!
+
+pass 2 of 20...
+	selected merge move from 21 possible moves: new bound - 48
+	selected merge move from 8 possible moves: new bound - 49
+	selected merge move from 6 possible moves: new bound - 50
+	selected merge move from 4 possible moves: new bound - 51
+	selected merge move from 42 possible moves: new bound - 51
+	selected merge move from 42 possible moves: new bound - 51
+	selected merge move from 41 possible moves: new bound - 51
+	selected merge move from 38 possible moves: new bound - 51
+	selected merge move from 37 possible moves: new bound - 51
+	selected merge move from 36 possible moves: new bound - 51
+	selected merge move from 14 possible moves: new bound - 51
+	selected merge move from 7 possible moves: new bound - 51
+	selected merge move from 5 possible moves: new bound - 51
+	selected merge move from 3 possible moves: new bound - 51
+bound: 51 (current maximum 51)
+
+pass 3 of 20...
+	selected merge move from 21 possible moves: new bound - 48
+	selected merge move from 8 possible moves: new bound - 49
+	selected merge move from 6 possible moves: new bound - 50
+	selected merge move from 4 possible moves: new bound - 51
+	selected merge move from 41 possible moves: new bound - 51
+	selected merge move from 40 possible moves: new bound - 51
+	selected merge move from 39 possible moves: new bound - 51
+	selected merge move from 16 possible moves: new bound - 51
+	selected merge move from 9 possible moves: new bound - 51
+	selected merge move from 6 possible moves: new bound - 51
+	selected merge move from 4 possible moves: new bound - 51
+	selected merge move from 2 possible moves: new bound - 51
+bound: 51 (current maximum 51)
+
+pass 4 of 20...
+	selected merge move from 21 possible moves: new bound - 48
+	selected merge move from 8 possible moves: new bound - 49
+	selected merge move from 4 possible moves: new bound - 50
+	selected merge move from 2 possible moves: new bound - 51
+	selected merge move from 40 possible moves: new bound - 51
+	selected merge move from 18 possible moves: new bound - 51
+	selected merge move from 11 possible moves: new bound - 51
+	selected merge move from 10 possible moves: new bound - 51
+	selected merge move from 8 possible moves: new bound - 51
+	selected merge move from 7 possible moves: new bound - 51
+	selected merge move from 3 possible moves: new bound - 51
+	selected merge move from 1 possible moves: new bound - 51
+bound: 51 (current maximum 51)
+
+pass 5 of 20...
+	selected merge move from 21 possible moves: new bound - 48
+	selected merge move from 17 possible moves: new bound - 49
+	selected merge move from 4 possible moves: new bound - 50
+	selected merge move from 2 possible moves: new bound - 51
+	selected merge move from 41 possible moves: new bound - 51
+	selected merge move from 39 possible moves: new bound - 51
+	selected merge move from 20 possible moves: new bound - 51
+	selected merge move from 23 possible moves: new bound - 51
+	selected merge move from 20 possible moves: new bound - 51
+	selected merge move from 19 possible moves: new bound - 51
+	selected merge move from 18 possible moves: new bound - 51
+	selected merge move from 17 possible moves: new bound - 51
+	selected merge move from 15 possible moves: new bound - 51
+	selected merge move from 11 possible moves: new bound - 51
+bound: 51 (current maximum 51)
+
+pass 6 of 20...
+	selected merge move from 21 possible moves: new bound - 48
+	selected merge move from 8 possible moves: new bound - 49
+	selected merge move from 4 possible moves: new bound - 50
+	selected merge move from 1 possible moves: new bound - 51
+	selected merge move from 41 possible moves: new bound - 51
+	selected merge move from 40 possible moves: new bound - 51
+	selected merge move from 39 possible moves: new bound - 51
+	selected merge move from 24 possible moves: new bound - 51
+	selected merge move from 22 possible moves: new bound - 51
+	selected merge move from 15 possible moves: new bound - 51
+	selected merge move from 14 possible moves: new bound - 51
+	selected merge move from 12 possible moves: new bound - 51
+	selected merge move from 11 possible moves: new bound - 51
+	selected merge move from 10 possible moves: new bound - 51
+bound: 51 (current maximum 51)
+
+pass 7 of 20...
+	selected merge move from 21 possible moves: new bound - 48
+	selected merge move from 8 possible moves: new bound - 49
+	selected merge move from 6 possible moves: new bound - 50
+	selected merge move from 2 possible moves: new bound - 51
+	selected merge move from 40 possible moves: new bound - 51
+	selected merge move from 16 possible moves: new bound - 51
+	selected merge move from 19 possible moves: new bound - 51
+	selected merge move from 18 possible moves: new bound - 51
+	selected merge move from 16 possible moves: new bound - 51
+	selected merge move from 15 possible moves: new bound - 51
+	selected merge move from 14 possible moves: new bound - 51
+	selected merge move from 13 possible moves: new bound - 51
+	selected merge move from 12 possible moves: new bound - 51
+	selected merge move from 11 possible moves: new bound - 51
+bound: 51 (current maximum 51)
+
+pass 8 of 20...
+	selected merge move from 21 possible moves: new bound - 48
+	selected merge move from 18 possible moves: new bound - 49
+	selected merge move from 6 possible moves: new bound - 50
+	selected merge move from 2 possible moves: new bound - 51
+	selected merge move from 41 possible moves: new bound - 51
+	selected merge move from 35 possible moves: new bound - 51
+	selected merge move from 26 possible moves: new bound - 51
+	selected merge move from 22 possible moves: new bound - 51
+	selected merge move from 20 possible moves: new bound - 51
+	selected merge move from 18 possible moves: new bound - 51
+	selected merge move from 17 possible moves: new bound - 51
+	selected merge move from 14 possible moves: new bound - 51
+	selected merge move from 12 possible moves: new bound - 51
+	selected merge move from 11 possible moves: new bound - 51
+bound: 51 (current maximum 51)
+
+pass 9 of 20...
+	selected merge move from 21 possible moves: new bound - 48
+	selected merge move from 8 possible moves: new bound - 49
+	selected merge move from 4 possible moves: new bound - 50
+	selected merge move from 2 possible moves: new bound - 51
+	selected merge move from 41 possible moves: new bound - 51
+	selected merge move from 24 possible moves: new bound - 51
+	selected merge move from 22 possible moves: new bound - 51
+	selected merge move from 30 possible moves: new bound - 51
+	selected merge move from 24 possible moves: new bound - 51
+	selected merge move from 23 possible moves: new bound - 51
+	selected merge move from 19 possible moves: new bound - 51
+	selected merge move from 17 possible moves: new bound - 51
+	selected merge move from 15 possible moves: new bound - 51
+	selected merge move from 14 possible moves: new bound - 51
+bound: 51 (current maximum 51)
+
+pass 10 of 20...
+	selected merge move from 21 possible moves: new bound - 48
+	selected merge move from 8 possible moves: new bound - 49
+	selected merge move from 5 possible moves: new bound - 50
+	selected merge move from 3 possible moves: new bound - 51
+	selected merge move from 41 possible moves: new bound - 51
+	selected merge move from 40 possible moves: new bound - 51
+	selected merge move from 39 possible moves: new bound - 51
+	selected merge move from 28 possible moves: new bound - 51
+	selected merge move from 25 possible moves: new bound - 51
+	selected merge move from 17 possible moves: new bound - 51
+	selected merge move from 15 possible moves: new bound - 51
+	selected merge move from 14 possible moves: new bound - 51
+	selected merge move from 13 possible moves: new bound - 51
+	selected merge move from 10 possible moves: new bound - 51
+bound: 51 (current maximum 51)
+
+pass 11 of 20...
+	selected merge move from 21 possible moves: new bound - 48
+	selected merge move from 20 possible moves: new bound - 49
+	selected merge move from 6 possible moves: new bound - 50
+	selected merge move from 2 possible moves: new bound - 51
+	selected merge move from 41 possible moves: new bound - 51
+	selected merge move from 40 possible moves: new bound - 51
+	selected merge move from 28 possible moves: new bound - 51
+	selected merge move from 22 possible moves: new bound - 51
+	selected merge move from 20 possible moves: new bound - 51
+	selected merge move from 23 possible moves: new bound - 51
+	selected merge move from 22 possible moves: new bound - 51
+	selected merge move from 15 possible moves: new bound - 51
+	selected merge move from 14 possible moves: new bound - 51
+	selected merge move from 13 possible moves: new bound - 51
+bound: 51 (current maximum 51)
+
+pass 12 of 20...
+	selected merge move from 21 possible moves: new bound - 48
+	selected merge move from 8 possible moves: new bound - 49
+	selected merge move from 4 possible moves: new bound - 50
+	selected merge move from 2 possible moves: new bound - 51
+	selected merge move from 40 possible moves: new bound - 51
+	selected merge move from 39 possible moves: new bound - 51
+	selected merge move from 38 possible moves: new bound - 51
+	selected merge move from 37 possible moves: new bound - 51
+	selected merge move from 36 possible moves: new bound - 51
+	selected merge move from 13 possible moves: new bound - 51
+	selected merge move from 12 possible moves: new bound - 51
+	selected merge move from 8 possible moves: new bound - 51
+	selected merge move from 7 possible moves: new bound - 51
+	selected merge move from 2 possible moves: new bound - 51
+bound: 51 (current maximum 51)
+
+pass 13 of 20...
+	selected merge move from 21 possible moves: new bound - 48
+	selected merge move from 8 possible moves: new bound - 49
+	selected merge move from 6 possible moves: new bound - 50
+	selected merge move from 2 possible moves: new bound - 51
+	selected merge move from 40 possible moves: new bound - 51
+	selected merge move from 24 possible moves: new bound - 51
+	selected merge move from 20 possible moves: new bound - 51
+	selected merge move from 19 possible moves: new bound - 51
+	selected merge move from 17 possible moves: new bound - 51
+	selected merge move from 12 possible moves: new bound - 51
+	selected merge move from 10 possible moves: new bound - 51
+	selected merge move from 4 possible moves: new bound - 51
+	selected merge move from 2 possible moves: new bound - 51
+	selected merge move from 1 possible moves: new bound - 51
+bound: 51 (current maximum 51)
+
+pass 14 of 20...
+	selected merge move from 21 possible moves: new bound - 48
+	selected merge move from 8 possible moves: new bound - 49
+	selected merge move from 4 possible moves: new bound - 50
+	selected merge move from 2 possible moves: new bound - 51
+	selected merge move from 40 possible moves: new bound - 51
+	selected merge move from 39 possible moves: new bound - 51
+	selected merge move from 11 possible moves: new bound - 51
+	selected merge move from 10 possible moves: new bound - 51
+	selected merge move from 6 possible moves: new bound - 51
+	selected merge move from 4 possible moves: new bound - 51
+	selected merge move from 2 possible moves: new bound - 51
+	selected merge move from 1 possible moves: new bound - 51
+bound: 51 (current maximum 51)
+
+pass 15 of 20...
+	selected merge move from 21 possible moves: new bound - 48
+	selected merge move from 7 possible moves: new bound - 49
+	selected merge move from 5 possible moves: new bound - 50
+	selected merge move from 3 possible moves: new bound - 51
+	selected merge move from 41 possible moves: new bound - 51
+	selected merge move from 40 possible moves: new bound - 51
+	selected merge move from 39 possible moves: new bound - 51
+	selected merge move from 36 possible moves: new bound - 51
+	selected merge move from 35 possible moves: new bound - 51
+	selected merge move from 34 possible moves: new bound - 51
+	selected merge move from 15 possible moves: new bound - 51
+	selected merge move from 14 possible moves: new bound - 51
+	selected merge move from 13 possible moves: new bound - 51
+	selected merge move from 12 possible moves: new bound - 51
+bound: 51 (current maximum 51)
+
+pass 16 of 20...
+	selected merge move from 21 possible moves: new bound - 48
+	selected merge move from 8 possible moves: new bound - 49
+	selected merge move from 4 possible moves: new bound - 50
+	selected merge move from 2 possible moves: new bound - 51
+	selected merge move from 40 possible moves: new bound - 51
+	selected merge move from 16 possible moves: new bound - 51
+	selected merge move from 15 possible moves: new bound - 51
+	selected merge move from 13 possible moves: new bound - 51
+	selected merge move from 8 possible moves: new bound - 51
+	selected merge move from 7 possible moves: new bound - 51
+	selected merge move from 5 possible moves: new bound - 51
+	selected merge move from 4 possible moves: new bound - 51
+bound: 51 (current maximum 51)
+
+pass 17 of 20...
+	selected merge move from 21 possible moves: new bound - 48
+	selected merge move from 16 possible moves: new bound - 49
+	selected merge move from 4 possible moves: new bound - 50
+	selected merge move from 2 possible moves: new bound - 51
+	selected merge move from 41 possible moves: new bound - 51
+	selected merge move from 29 possible moves: new bound - 51
+	selected merge move from 28 possible moves: new bound - 51
+	selected merge move from 20 possible moves: new bound - 51
+	selected merge move from 18 possible moves: new bound - 51
+	selected merge move from 15 possible moves: new bound - 51
+	selected merge move from 10 possible moves: new bound - 51
+	selected merge move from 8 possible moves: new bound - 51
+	selected merge move from 3 possible moves: new bound - 51
+	selected merge move from 1 possible moves: new bound - 51
+bound: 51 (current maximum 51)
+
+pass 18 of 20...
+	selected merge move from 21 possible moves: new bound - 48
+	selected merge move from 8 possible moves: new bound - 49
+	selected merge move from 4 possible moves: new bound - 50
+	selected merge move from 2 possible moves: new bound - 51
+	selected merge move from 42 possible moves: new bound - 51
+	selected merge move from 41 possible moves: new bound - 51
+	selected merge move from 31 possible moves: new bound - 51
+	selected merge move from 19 possible moves: new bound - 51
+	selected merge move from 18 possible moves: new bound - 51
+	selected merge move from 16 possible moves: new bound - 51
+	selected merge move from 12 possible moves: new bound - 51
+	selected merge move from 11 possible moves: new bound - 51
+	selected merge move from 9 possible moves: new bound - 51
+	selected merge move from 8 possible moves: new bound - 51
+bound: 51 (current maximum 51)
+
+pass 19 of 20...
+	selected merge move from 21 possible moves: new bound - 48
+	selected merge move from 8 possible moves: new bound - 49
+	selected merge move from 6 possible moves: new bound - 50
+	selected merge move from 4 possible moves: new bound - 51
+	selected merge move from 41 possible moves: new bound - 51
+	selected merge move from 34 possible moves: new bound - 51
+	selected merge move from 31 possible moves: new bound - 51
+	selected merge move from 22 possible moves: new bound - 51
+	selected merge move from 13 possible moves: new bound - 51
+	selected merge move from 8 possible moves: new bound - 51
+	selected merge move from 6 possible moves: new bound - 51
+	selected merge move from 5 possible moves: new bound - 51
+	selected merge move from 4 possible moves: new bound - 51
+	selected merge move from 2 possible moves: new bound - 51
+bound: 51 (current maximum 51)
+
+pass 20 of 20...
+	selected merge move from 21 possible moves: new bound - 48
+	selected merge move from 8 possible moves: new bound - 49
+	selected merge move from 6 possible moves: new bound - 50
+	selected merge move from 2 possible moves: new bound - 51
+	selected merge move from 41 possible moves: new bound - 51
+	selected merge move from 40 possible moves: new bound - 51
+	selected merge move from 28 possible moves: new bound - 51
+	selected merge move from 20 possible moves: new bound - 51
+	selected merge move from 15 possible moves: new bound - 51
+	selected merge move from 13 possible moves: new bound - 51
+	selected merge move from 10 possible moves: new bound - 51
+	selected merge move from 5 possible moves: new bound - 51
+	selected merge move from 3 possible moves: new bound - 51
+	selected merge move from 1 possible moves: new bound - 51
+bound: 51 (current maximum 51)
+
+distribution of max bounds
+======================================
+
+	bound: 51 - frequency 1
+
+======================================
+
+MinMax Squeeze completed in 00:00:00

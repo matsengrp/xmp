@@ -1,0 +1,62 @@
+
+generating starting partition using default algorithm...
+partition created: initial bound 38
+
+starting MinMax Squeeze
+=======================
+
+generating list of good moves...
+
+pass 1 of 5...
+	selected merge move from 4 possible moves: new bound - 39
+	selected merge move from 33 possible moves: new bound - 39
+	selected merge move from 32 possible moves: new bound - 39
+	selected merge move from 15 possible moves: new bound - 39
+	selected merge move from 11 possible moves: new bound - 39
+	selected merge move from 8 possible moves: new bound - 39
+bound: 39 new maximum!
+
+pass 2 of 5...
+	selected merge move from 4 possible moves: new bound - 39
+	selected merge move from 33 possible moves: new bound - 39
+	selected merge move from 32 possible moves: new bound - 39
+	selected merge move from 31 possible moves: new bound - 39
+	selected merge move from 12 possible moves: new bound - 39
+	selected merge move from 8 possible moves: new bound - 39
+bound: 39 (current maximum 39)
+
+pass 3 of 5...
+	selected merge move from 4 possible moves: new bound - 39
+	selected merge move from 33 possible moves: new bound - 39
+	selected merge move from 32 possible moves: new bound - 39
+	selected merge move from 31 possible moves: new bound - 39
+	selected merge move from 9 possible moves: new bound - 39
+	selected merge move from 7 possible moves: new bound - 39
+bound: 39 (current maximum 39)
+
+pass 4 of 5...
+	selected merge move from 4 possible moves: new bound - 39
+	selected merge move from 33 possible moves: new bound - 39
+	selected merge move from 32 possible moves: new bound - 39
+	selected merge move from 15 possible moves: new bound - 39
+	selected merge move from 12 possible moves: new bound - 39
+	selected merge move from 6 possible moves: new bound - 39
+bound: 39 (current maximum 39)
+
+pass 5 of 5...
+	selected merge move from 4 possible moves: new bound - 39
+	selected merge move from 33 possible moves: new bound - 39
+	selected merge move from 32 possible moves: new bound - 39
+	selected merge move from 31 possible moves: new bound - 39
+	selected merge move from 30 possible moves: new bound - 39
+	selected merge move from 8 possible moves: new bound - 39
+bound: 39 (current maximum 39)
+
+distribution of max bounds
+======================================
+
+	bound: 39 - frequency 1
+
+======================================
+
+MinMax Squeeze completed in 00:00:00

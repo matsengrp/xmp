@@ -1,0 +1,237 @@
+
+generating starting partition using default algorithm...
+partition created: initial bound 30
+
+starting MinMax Squeeze
+=======================
+
+generating list of good moves...
+
+pass 1 of 20...
+	selected merge move from 4 possible moves: new bound - 31
+	selected merge move from 28 possible moves: new bound - 31
+	selected merge move from 27 possible moves: new bound - 31
+	selected merge move from 11 possible moves: new bound - 31
+	selected merge move from 8 possible moves: new bound - 31
+	selected merge move from 6 possible moves: new bound - 31
+	selected merge move from 4 possible moves: new bound - 31
+	selected merge move from 1 possible moves: new bound - 31
+bound: 31 new maximum!
+
+pass 2 of 20...
+	selected merge move from 4 possible moves: new bound - 31
+	selected merge move from 28 possible moves: new bound - 31
+	selected merge move from 27 possible moves: new bound - 31
+	selected merge move from 11 possible moves: new bound - 31
+	selected merge move from 9 possible moves: new bound - 31
+	selected merge move from 7 possible moves: new bound - 31
+	selected merge move from 3 possible moves: new bound - 31
+	selected merge move from 2 possible moves: new bound - 31
+bound: 31 (current maximum 31)
+
+pass 3 of 20...
+	selected merge move from 4 possible moves: new bound - 31
+	selected merge move from 28 possible moves: new bound - 31
+	selected merge move from 27 possible moves: new bound - 31
+	selected merge move from 26 possible moves: new bound - 31
+	selected merge move from 25 possible moves: new bound - 31
+	selected merge move from 7 possible moves: new bound - 31
+	selected merge move from 3 possible moves: new bound - 31
+	selected merge move from 1 possible moves: new bound - 31
+bound: 31 (current maximum 31)
+
+pass 4 of 20...
+	selected merge move from 4 possible moves: new bound - 31
+	selected merge move from 28 possible moves: new bound - 31
+	selected merge move from 27 possible moves: new bound - 31
+	selected merge move from 26 possible moves: new bound - 31
+	selected merge move from 25 possible moves: new bound - 31
+	selected merge move from 6 possible moves: new bound - 31
+	selected merge move from 4 possible moves: new bound - 31
+	selected merge move from 3 possible moves: new bound - 31
+bound: 31 (current maximum 31)
+
+pass 5 of 20...
+	selected merge move from 4 possible moves: new bound - 31
+	selected merge move from 28 possible moves: new bound - 31
+	selected merge move from 27 possible moves: new bound - 31
+	selected merge move from 16 possible moves: new bound - 31
+	selected merge move from 8 possible moves: new bound - 31
+	selected merge move from 6 possible moves: new bound - 31
+	selected merge move from 4 possible moves: new bound - 31
+	selected merge move from 1 possible moves: new bound - 31
+bound: 31 (current maximum 31)
+
+pass 6 of 20...
+	selected merge move from 4 possible moves: new bound - 31
+	selected merge move from 28 possible moves: new bound - 31
+	selected merge move from 19 possible moves: new bound - 31
+	selected merge move from 16 possible moves: new bound - 31
+	selected merge move from 8 possible moves: new bound - 31
+	selected merge move from 6 possible moves: new bound - 31
+	selected merge move from 4 possible moves: new bound - 31
+	selected merge move from 1 possible moves: new bound - 31
+bound: 31 (current maximum 31)
+
+pass 7 of 20...
+	selected merge move from 4 possible moves: new bound - 31
+	selected merge move from 28 possible moves: new bound - 31
+	selected merge move from 27 possible moves: new bound - 31
+	selected merge move from 26 possible moves: new bound - 31
+	selected merge move from 25 possible moves: new bound - 31
+	selected merge move from 16 possible moves: new bound - 31
+	selected merge move from 5 possible moves: new bound - 31
+	selected merge move from 1 possible moves: new bound - 31
+bound: 31 (current maximum 31)
+
+pass 8 of 20...
+	selected merge move from 4 possible moves: new bound - 31
+	selected merge move from 28 possible moves: new bound - 31
+	selected merge move from 22 possible moves: new bound - 31
+	selected merge move from 11 possible moves: new bound - 31
+	selected merge move from 10 possible moves: new bound - 31
+	selected merge move from 8 possible moves: new bound - 31
+	selected merge move from 3 possible moves: new bound - 31
+	selected merge move from 2 possible moves: new bound - 31
+bound: 31 (current maximum 31)
+
+pass 9 of 20...
+	selected merge move from 4 possible moves: new bound - 31
+	selected merge move from 28 possible moves: new bound - 31
+	selected merge move from 27 possible moves: new bound - 31
+	selected merge move from 11 possible moves: new bound - 31
+	selected merge move from 8 possible moves: new bound - 31
+	selected merge move from 5 possible moves: new bound - 31
+	selected merge move from 4 possible moves: new bound - 31
+	selected merge move from 2 possible moves: new bound - 31
+bound: 31 (current maximum 31)
+
+pass 10 of 20...
+	selected merge move from 4 possible moves: new bound - 31
+	selected merge move from 28 possible moves: new bound - 31
+	selected merge move from 27 possible moves: new bound - 31
+	selected merge move from 26 possible moves: new bound - 31
+	selected merge move from 25 possible moves: new bound - 31
+	selected merge move from 6 possible moves: new bound - 31
+	selected merge move from 5 possible moves: new bound - 31
+	selected merge move from 2 possible moves: new bound - 31
+bound: 31 (current maximum 31)
+
+pass 11 of 20...
+	selected merge move from 4 possible moves: new bound - 31
+	selected merge move from 28 possible moves: new bound - 31
+	selected merge move from 27 possible moves: new bound - 31
+	selected merge move from 16 possible moves: new bound - 31
+	selected merge move from 8 possible moves: new bound - 31
+	selected merge move from 5 possible moves: new bound - 31
+	selected merge move from 3 possible moves: new bound - 31
+	selected merge move from 1 possible moves: new bound - 31
+bound: 31 (current maximum 31)
+
+pass 12 of 20...
+	selected merge move from 4 possible moves: new bound - 31
+	selected merge move from 28 possible moves: new bound - 31
+	selected merge move from 27 possible moves: new bound - 31
+	selected merge move from 26 possible moves: new bound - 31
+	selected merge move from 25 possible moves: new bound - 31
+	selected merge move from 7 possible moves: new bound - 31
+	selected merge move from 3 possible moves: new bound - 31
+	selected merge move from 1 possible moves: new bound - 31
+bound: 31 (current maximum 31)
+
+pass 13 of 20...
+	selected merge move from 4 possible moves: new bound - 31
+	selected merge move from 28 possible moves: new bound - 31
+	selected merge move from 22 possible moves: new bound - 31
+	selected merge move from 11 possible moves: new bound - 31
+	selected merge move from 9 possible moves: new bound - 31
+	selected merge move from 7 possible moves: new bound - 31
+	selected merge move from 4 possible moves: new bound - 31
+	selected merge move from 1 possible moves: new bound - 31
+bound: 31 (current maximum 31)
+
+pass 14 of 20...
+	selected merge move from 4 possible moves: new bound - 31
+	selected merge move from 28 possible moves: new bound - 31
+	selected merge move from 27 possible moves: new bound - 31
+	selected merge move from 11 possible moves: new bound - 31
+	selected merge move from 8 possible moves: new bound - 31
+	selected merge move from 5 possible moves: new bound - 31
+	selected merge move from 3 possible moves: new bound - 31
+	selected merge move from 2 possible moves: new bound - 31
+bound: 31 (current maximum 31)
+
+pass 15 of 20...
+	selected merge move from 4 possible moves: new bound - 31
+	selected merge move from 28 possible moves: new bound - 31
+	selected merge move from 27 possible moves: new bound - 31
+	selected merge move from 20 possible moves: new bound - 31
+	selected merge move from 9 possible moves: new bound - 31
+	selected merge move from 7 possible moves: new bound - 31
+	selected merge move from 3 possible moves: new bound - 31
+	selected merge move from 1 possible moves: new bound - 31
+bound: 31 (current maximum 31)
+
+pass 16 of 20...
+	selected merge move from 4 possible moves: new bound - 31
+	selected merge move from 28 possible moves: new bound - 31
+	selected merge move from 27 possible moves: new bound - 31
+	selected merge move from 26 possible moves: new bound - 31
+	selected merge move from 25 possible moves: new bound - 31
+	selected merge move from 5 possible moves: new bound - 31
+	selected merge move from 3 possible moves: new bound - 31
+	selected merge move from 2 possible moves: new bound - 31
+bound: 31 (current maximum 31)
+
+pass 17 of 20...
+	selected merge move from 4 possible moves: new bound - 31
+	selected merge move from 28 possible moves: new bound - 31
+	selected merge move from 27 possible moves: new bound - 31
+	selected merge move from 26 possible moves: new bound - 31
+	selected merge move from 9 possible moves: new bound - 31
+	selected merge move from 7 possible moves: new bound - 31
+	selected merge move from 5 possible moves: new bound - 31
+	selected merge move from 1 possible moves: new bound - 31
+bound: 31 (current maximum 31)
+
+pass 18 of 20...
+	selected merge move from 4 possible moves: new bound - 31
+	selected merge move from 28 possible moves: new bound - 31
+	selected merge move from 22 possible moves: new bound - 31
+	selected merge move from 20 possible moves: new bound - 31
+	selected merge move from 9 possible moves: new bound - 31
+	selected merge move from 8 possible moves: new bound - 31
+	selected merge move from 3 possible moves: new bound - 31
+	selected merge move from 1 possible moves: new bound - 31
+bound: 31 (current maximum 31)
+
+pass 19 of 20...
+	selected merge move from 4 possible moves: new bound - 31
+	selected merge move from 28 possible moves: new bound - 31
+	selected merge move from 27 possible moves: new bound - 31
+	selected merge move from 20 possible moves: new bound - 31
+	selected merge move from 9 possible moves: new bound - 31
+	selected merge move from 7 possible moves: new bound - 31
+	selected merge move from 3 possible moves: new bound - 31
+	selected merge move from 1 possible moves: new bound - 31
+bound: 31 (current maximum 31)
+
+pass 20 of 20...
+	selected merge move from 4 possible moves: new bound - 31
+	selected merge move from 28 possible moves: new bound - 31
+	selected merge move from 27 possible moves: new bound - 31
+	selected merge move from 26 possible moves: new bound - 31
+	selected merge move from 25 possible moves: new bound - 31
+	selected merge move from 24 possible moves: new bound - 31
+	selected merge move from 3 possible moves: new bound - 31
+	selected merge move from 2 possible moves: new bound - 31
+bound: 31 (current maximum 31)
+
+distribution of max bounds
+======================================
+
+	bound: 31 - frequency 1
+
+======================================
+
+MinMax Squeeze completed in 00:00:00

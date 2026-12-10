@@ -1,0 +1,4029 @@
+
+generating starting partition using likelygroup algorithm...
+partition created: initial bound 138
+
+loading optimal site data from treefile a_tree.tre...
+optimal site data loaded: bound 195
+
+estimating difficulty of problem (sites/upper bound): 0.6718
+some chance of finding a correct soloution
+
+starting MinMax Squeeze
+=======================
+
+generating list of good moves...
+
+pass 1 of 1000...
+bound: 181 new maximum!
+
+pass 2 of 1000...
+bound: 183 new maximum!
+
+pass 3 of 1000...
+bound: 182 (current maximum 183)
+
+pass 4 of 1000...
+bound: 182 (current maximum 183)
+
+pass 5 of 1000...
+bound: 177 (current maximum 183)
+
+pass 6 of 1000...
+bound: 180 (current maximum 183)
+
+pass 7 of 1000...
+bound: 182 (current maximum 183)
+
+pass 8 of 1000...
+bound: 183 (current maximum 183)
+
+pass 9 of 1000...
+bound: 178 (current maximum 183)
+
+pass 10 of 1000...
+bound: 181 (current maximum 183)
+
+pass 11 of 1000...
+bound: 180 (current maximum 183)
+
+pass 12 of 1000...
+bound: 184 new maximum!
+
+pass 13 of 1000...
+bound: 179 (current maximum 184)
+
+pass 14 of 1000...
+bound: 181 (current maximum 184)
+
+pass 15 of 1000...
+bound: 180 (current maximum 184)
+
+pass 16 of 1000...
+bound: 182 (current maximum 184)
+
+pass 17 of 1000...
+bound: 182 (current maximum 184)
+
+pass 18 of 1000...
+bound: 180 (current maximum 184)
+
+pass 19 of 1000...
+bound: 183 (current maximum 184)
+
+pass 20 of 1000...
+bound: 181 (current maximum 184)
+
+pass 21 of 1000...
+bound: 180 (current maximum 184)
+
+pass 22 of 1000...
+bound: 184 (current maximum 184)
+
+pass 23 of 1000...
+bound: 178 (current maximum 184)
+
+pass 24 of 1000...
+bound: 179 (current maximum 184)
+
+pass 25 of 1000...
+bound: 182 (current maximum 184)
+
+pass 26 of 1000...
+bound: 181 (current maximum 184)
+
+pass 27 of 1000...
+bound: 179 (current maximum 184)
+
+pass 28 of 1000...
+bound: 182 (current maximum 184)
+
+pass 29 of 1000...
+bound: 182 (current maximum 184)
+
+pass 30 of 1000...
+bound: 180 (current maximum 184)
+
+pass 31 of 1000...
+bound: 180 (current maximum 184)
+
+pass 32 of 1000...
+bound: 183 (current maximum 184)
+
+pass 33 of 1000...
+bound: 180 (current maximum 184)
+
+pass 34 of 1000...
+bound: 181 (current maximum 184)
+
+pass 35 of 1000...
+bound: 183 (current maximum 184)
+
+pass 36 of 1000...
+bound: 183 (current maximum 184)
+
+pass 37 of 1000...
+bound: 181 (current maximum 184)
+
+pass 38 of 1000...
+bound: 182 (current maximum 184)
+
+pass 39 of 1000...
+bound: 180 (current maximum 184)
+
+pass 40 of 1000...
+bound: 179 (current maximum 184)
+
+pass 41 of 1000...
+bound: 183 (current maximum 184)
+
+pass 42 of 1000...
+bound: 184 (current maximum 184)
+
+pass 43 of 1000...
+bound: 182 (current maximum 184)
+
+pass 44 of 1000...
+bound: 181 (current maximum 184)
+
+pass 45 of 1000...
+bound: 182 (current maximum 184)
+
+pass 46 of 1000...
+bound: 181 (current maximum 184)
+
+pass 47 of 1000...
+bound: 180 (current maximum 184)
+
+pass 48 of 1000...
+bound: 179 (current maximum 184)
+
+pass 49 of 1000...
+bound: 181 (current maximum 184)
+
+pass 50 of 1000...
+bound: 182 (current maximum 184)
+
+pass 51 of 1000...
+bound: 179 (current maximum 184)
+
+pass 52 of 1000...
+bound: 177 (current maximum 184)
+
+pass 53 of 1000...
+bound: 184 (current maximum 184)
+
+pass 54 of 1000...
+bound: 183 (current maximum 184)
+
+pass 55 of 1000...
+bound: 181 (current maximum 184)
+
+pass 56 of 1000...
+bound: 183 (current maximum 184)
+
+pass 57 of 1000...
+bound: 181 (current maximum 184)
+
+pass 58 of 1000...
+bound: 181 (current maximum 184)
+
+pass 59 of 1000...
+bound: 177 (current maximum 184)
+
+pass 60 of 1000...
+bound: 182 (current maximum 184)
+
+pass 61 of 1000...
+bound: 181 (current maximum 184)
+
+pass 62 of 1000...
+bound: 183 (current maximum 184)
+
+pass 63 of 1000...
+bound: 180 (current maximum 184)
+
+pass 64 of 1000...
+bound: 182 (current maximum 184)
+
+pass 65 of 1000...
+bound: 184 (current maximum 184)
+
+pass 66 of 1000...
+bound: 183 (current maximum 184)
+
+pass 67 of 1000...
+bound: 182 (current maximum 184)
+
+pass 68 of 1000...
+bound: 180 (current maximum 184)
+
+pass 69 of 1000...
+bound: 181 (current maximum 184)
+
+pass 70 of 1000...
+bound: 180 (current maximum 184)
+
+pass 71 of 1000...
+bound: 182 (current maximum 184)
+
+pass 72 of 1000...
+bound: 182 (current maximum 184)
+
+pass 73 of 1000...
+bound: 180 (current maximum 184)
+
+pass 74 of 1000...
+bound: 178 (current maximum 184)
+
+pass 75 of 1000...
+bound: 183 (current maximum 184)
+
+pass 76 of 1000...
+bound: 181 (current maximum 184)
+
+pass 77 of 1000...
+bound: 180 (current maximum 184)
+
+pass 78 of 1000...
+bound: 179 (current maximum 184)
+
+pass 79 of 1000...
+bound: 181 (current maximum 184)
+
+pass 80 of 1000...
+bound: 182 (current maximum 184)
+
+pass 81 of 1000...
+bound: 184 (current maximum 184)
+
+pass 82 of 1000...
+bound: 182 (current maximum 184)
+
+pass 83 of 1000...
+bound: 182 (current maximum 184)
+
+pass 84 of 1000...
+bound: 180 (current maximum 184)
+
+pass 85 of 1000...
+bound: 183 (current maximum 184)
+
+pass 86 of 1000...
+bound: 184 (current maximum 184)
+
+pass 87 of 1000...
+bound: 178 (current maximum 184)
+
+pass 88 of 1000...
+bound: 181 (current maximum 184)
+
+pass 89 of 1000...
+bound: 182 (current maximum 184)
+
+pass 90 of 1000...
+bound: 181 (current maximum 184)
+
+pass 91 of 1000...
+bound: 181 (current maximum 184)
+
+pass 92 of 1000...
+bound: 183 (current maximum 184)
+
+pass 93 of 1000...
+bound: 184 (current maximum 184)
+
+pass 94 of 1000...
+bound: 183 (current maximum 184)
+
+pass 95 of 1000...
+bound: 181 (current maximum 184)
+
+pass 96 of 1000...
+bound: 181 (current maximum 184)
+
+pass 97 of 1000...
+bound: 185 new maximum!
+
+pass 98 of 1000...
+bound: 184 (current maximum 185)
+
+pass 99 of 1000...
+bound: 184 (current maximum 185)
+
+pass 100 of 1000...
+bound: 180 (current maximum 185)
+
+pass 101 of 1000...
+bound: 183 (current maximum 185)
+
+pass 102 of 1000...
+bound: 181 (current maximum 185)
+
+pass 103 of 1000...
+bound: 182 (current maximum 185)
+
+pass 104 of 1000...
+bound: 180 (current maximum 185)
+
+pass 105 of 1000...
+bound: 182 (current maximum 185)
+
+pass 106 of 1000...
+bound: 181 (current maximum 185)
+
+pass 107 of 1000...
+bound: 182 (current maximum 185)
+
+pass 108 of 1000...
+bound: 177 (current maximum 185)
+
+pass 109 of 1000...
+bound: 181 (current maximum 185)
+
+pass 110 of 1000...
+bound: 182 (current maximum 185)
+
+pass 111 of 1000...
+bound: 182 (current maximum 185)
+
+pass 112 of 1000...
+bound: 180 (current maximum 185)
+
+pass 113 of 1000...
+bound: 180 (current maximum 185)
+
+pass 114 of 1000...
+bound: 181 (current maximum 185)
+
+pass 115 of 1000...
+bound: 178 (current maximum 185)
+
+pass 116 of 1000...
+bound: 182 (current maximum 185)
+
+pass 117 of 1000...
+bound: 180 (current maximum 185)
+
+pass 118 of 1000...
+bound: 183 (current maximum 185)
+
+pass 119 of 1000...
+bound: 178 (current maximum 185)
+
+pass 120 of 1000...
+bound: 184 (current maximum 185)
+
+pass 121 of 1000...
+bound: 180 (current maximum 185)
+
+pass 122 of 1000...
+bound: 181 (current maximum 185)
+
+pass 123 of 1000...
+bound: 182 (current maximum 185)
+
+pass 124 of 1000...
+bound: 182 (current maximum 185)
+
+pass 125 of 1000...
+bound: 181 (current maximum 185)
+
+pass 126 of 1000...
+bound: 184 (current maximum 185)
+
+pass 127 of 1000...
+bound: 184 (current maximum 185)
+
+pass 128 of 1000...
+bound: 185 (current maximum 185)
+
+pass 129 of 1000...
+bound: 182 (current maximum 185)
+
+pass 130 of 1000...
+bound: 181 (current maximum 185)
+
+pass 131 of 1000...
+bound: 181 (current maximum 185)
+
+pass 132 of 1000...
+bound: 179 (current maximum 185)
+
+pass 133 of 1000...
+bound: 186 new maximum!
+
+pass 134 of 1000...
+bound: 181 (current maximum 186)
+
+pass 135 of 1000...
+bound: 183 (current maximum 186)
+
+pass 136 of 1000...
+bound: 179 (current maximum 186)
+
+pass 137 of 1000...
+bound: 183 (current maximum 186)
+
+pass 138 of 1000...
+bound: 179 (current maximum 186)
+
+pass 139 of 1000...
+bound: 182 (current maximum 186)
+
+pass 140 of 1000...
+bound: 182 (current maximum 186)
+
+pass 141 of 1000...
+bound: 180 (current maximum 186)
+
+pass 142 of 1000...
+bound: 179 (current maximum 186)
+
+pass 143 of 1000...
+bound: 182 (current maximum 186)
+
+pass 144 of 1000...
+bound: 181 (current maximum 186)
+
+pass 145 of 1000...
+bound: 185 (current maximum 186)
+
+pass 146 of 1000...
+bound: 182 (current maximum 186)
+
+pass 147 of 1000...
+bound: 183 (current maximum 186)
+
+pass 148 of 1000...
+bound: 182 (current maximum 186)
+
+pass 149 of 1000...
+bound: 181 (current maximum 186)
+
+pass 150 of 1000...
+bound: 178 (current maximum 186)
+
+pass 151 of 1000...
+bound: 181 (current maximum 186)
+
+pass 152 of 1000...
+bound: 182 (current maximum 186)
+
+pass 153 of 1000...
+bound: 181 (current maximum 186)
+
+pass 154 of 1000...
+bound: 182 (current maximum 186)
+
+pass 155 of 1000...
+bound: 184 (current maximum 186)
+
+pass 156 of 1000...
+bound: 181 (current maximum 186)
+
+pass 157 of 1000...
+bound: 178 (current maximum 186)
+
+pass 158 of 1000...
+bound: 183 (current maximum 186)
+
+pass 159 of 1000...
+bound: 184 (current maximum 186)
+
+pass 160 of 1000...
+bound: 181 (current maximum 186)
+
+pass 161 of 1000...
+bound: 184 (current maximum 186)
+
+pass 162 of 1000...
+bound: 183 (current maximum 186)
+
+pass 163 of 1000...
+bound: 181 (current maximum 186)
+
+pass 164 of 1000...
+bound: 183 (current maximum 186)
+
+pass 165 of 1000...
+bound: 182 (current maximum 186)
+
+pass 166 of 1000...
+bound: 181 (current maximum 186)
+
+pass 167 of 1000...
+bound: 182 (current maximum 186)
+
+pass 168 of 1000...
+bound: 183 (current maximum 186)
+
+pass 169 of 1000...
+bound: 179 (current maximum 186)
+
+pass 170 of 1000...
+bound: 180 (current maximum 186)
+
+pass 171 of 1000...
+bound: 183 (current maximum 186)
+
+pass 172 of 1000...
+bound: 185 (current maximum 186)
+
+pass 173 of 1000...
+bound: 181 (current maximum 186)
+
+pass 174 of 1000...
+bound: 179 (current maximum 186)
+
+pass 175 of 1000...
+bound: 183 (current maximum 186)
+
+pass 176 of 1000...
+bound: 179 (current maximum 186)
+
+pass 177 of 1000...
+bound: 182 (current maximum 186)
+
+pass 178 of 1000...
+bound: 183 (current maximum 186)
+
+pass 179 of 1000...
+bound: 181 (current maximum 186)
+
+pass 180 of 1000...
+bound: 180 (current maximum 186)
+
+pass 181 of 1000...
+bound: 182 (current maximum 186)
+
+pass 182 of 1000...
+bound: 182 (current maximum 186)
+
+pass 183 of 1000...
+bound: 180 (current maximum 186)
+
+pass 184 of 1000...
+bound: 182 (current maximum 186)
+
+pass 185 of 1000...
+bound: 185 (current maximum 186)
+
+pass 186 of 1000...
+bound: 182 (current maximum 186)
+
+pass 187 of 1000...
+bound: 186 (current maximum 186)
+
+pass 188 of 1000...
+bound: 181 (current maximum 186)
+
+pass 189 of 1000...
+bound: 183 (current maximum 186)
+
+pass 190 of 1000...
+bound: 183 (current maximum 186)
+
+pass 191 of 1000...
+bound: 179 (current maximum 186)
+
+pass 192 of 1000...
+bound: 184 (current maximum 186)
+
+pass 193 of 1000...
+bound: 181 (current maximum 186)
+
+pass 194 of 1000...
+bound: 182 (current maximum 186)
+
+pass 195 of 1000...
+bound: 182 (current maximum 186)
+
+pass 196 of 1000...
+bound: 181 (current maximum 186)
+
+pass 197 of 1000...
+bound: 179 (current maximum 186)
+
+pass 198 of 1000...
+bound: 179 (current maximum 186)
+
+pass 199 of 1000...
+bound: 179 (current maximum 186)
+
+pass 200 of 1000...
+bound: 182 (current maximum 186)
+
+pass 201 of 1000...
+bound: 179 (current maximum 186)
+
+pass 202 of 1000...
+bound: 183 (current maximum 186)
+
+pass 203 of 1000...
+bound: 181 (current maximum 186)
+
+pass 204 of 1000...
+bound: 185 (current maximum 186)
+
+pass 205 of 1000...
+bound: 180 (current maximum 186)
+
+pass 206 of 1000...
+bound: 181 (current maximum 186)
+
+pass 207 of 1000...
+bound: 180 (current maximum 186)
+
+pass 208 of 1000...
+bound: 183 (current maximum 186)
+
+pass 209 of 1000...
+bound: 181 (current maximum 186)
+
+pass 210 of 1000...
+bound: 183 (current maximum 186)
+
+pass 211 of 1000...
+bound: 180 (current maximum 186)
+
+pass 212 of 1000...
+bound: 182 (current maximum 186)
+
+pass 213 of 1000...
+bound: 184 (current maximum 186)
+
+pass 214 of 1000...
+bound: 180 (current maximum 186)
+
+pass 215 of 1000...
+bound: 181 (current maximum 186)
+
+pass 216 of 1000...
+bound: 182 (current maximum 186)
+
+pass 217 of 1000...
+bound: 184 (current maximum 186)
+
+pass 218 of 1000...
+bound: 183 (current maximum 186)
+
+pass 219 of 1000...
+bound: 181 (current maximum 186)
+
+pass 220 of 1000...
+bound: 183 (current maximum 186)
+
+pass 221 of 1000...
+bound: 184 (current maximum 186)
+
+pass 222 of 1000...
+bound: 182 (current maximum 186)
+
+pass 223 of 1000...
+bound: 181 (current maximum 186)
+
+pass 224 of 1000...
+bound: 180 (current maximum 186)
+
+pass 225 of 1000...
+bound: 182 (current maximum 186)
+
+pass 226 of 1000...
+bound: 181 (current maximum 186)
+
+pass 227 of 1000...
+bound: 179 (current maximum 186)
+
+pass 228 of 1000...
+bound: 182 (current maximum 186)
+
+pass 229 of 1000...
+bound: 182 (current maximum 186)
+
+pass 230 of 1000...
+bound: 182 (current maximum 186)
+
+pass 231 of 1000...
+bound: 182 (current maximum 186)
+
+pass 232 of 1000...
+bound: 180 (current maximum 186)
+
+pass 233 of 1000...
+bound: 181 (current maximum 186)
+
+pass 234 of 1000...
+bound: 183 (current maximum 186)
+
+pass 235 of 1000...
+bound: 183 (current maximum 186)
+
+pass 236 of 1000...
+bound: 182 (current maximum 186)
+
+pass 237 of 1000...
+bound: 182 (current maximum 186)
+
+pass 238 of 1000...
+bound: 186 (current maximum 186)
+
+pass 239 of 1000...
+bound: 183 (current maximum 186)
+
+pass 240 of 1000...
+bound: 185 (current maximum 186)
+
+pass 241 of 1000...
+bound: 182 (current maximum 186)
+
+pass 242 of 1000...
+bound: 182 (current maximum 186)
+
+pass 243 of 1000...
+bound: 181 (current maximum 186)
+
+pass 244 of 1000...
+bound: 180 (current maximum 186)
+
+pass 245 of 1000...
+bound: 180 (current maximum 186)
+
+pass 246 of 1000...
+bound: 185 (current maximum 186)
+
+pass 247 of 1000...
+bound: 183 (current maximum 186)
+
+pass 248 of 1000...
+bound: 183 (current maximum 186)
+
+pass 249 of 1000...
+bound: 180 (current maximum 186)
+
+pass 250 of 1000...
+bound: 181 (current maximum 186)
+
+pass 251 of 1000...
+bound: 179 (current maximum 186)
+
+pass 252 of 1000...
+bound: 180 (current maximum 186)
+
+pass 253 of 1000...
+bound: 180 (current maximum 186)
+
+pass 254 of 1000...
+bound: 178 (current maximum 186)
+
+pass 255 of 1000...
+bound: 185 (current maximum 186)
+
+pass 256 of 1000...
+bound: 185 (current maximum 186)
+
+pass 257 of 1000...
+bound: 182 (current maximum 186)
+
+pass 258 of 1000...
+bound: 181 (current maximum 186)
+
+pass 259 of 1000...
+bound: 183 (current maximum 186)
+
+pass 260 of 1000...
+bound: 181 (current maximum 186)
+
+pass 261 of 1000...
+bound: 183 (current maximum 186)
+
+pass 262 of 1000...
+bound: 186 (current maximum 186)
+
+pass 263 of 1000...
+bound: 182 (current maximum 186)
+
+pass 264 of 1000...
+bound: 179 (current maximum 186)
+
+pass 265 of 1000...
+bound: 181 (current maximum 186)
+
+pass 266 of 1000...
+bound: 183 (current maximum 186)
+
+pass 267 of 1000...
+bound: 184 (current maximum 186)
+
+pass 268 of 1000...
+bound: 182 (current maximum 186)
+
+pass 269 of 1000...
+bound: 183 (current maximum 186)
+
+pass 270 of 1000...
+bound: 182 (current maximum 186)
+
+pass 271 of 1000...
+bound: 182 (current maximum 186)
+
+pass 272 of 1000...
+bound: 180 (current maximum 186)
+
+pass 273 of 1000...
+bound: 179 (current maximum 186)
+
+pass 274 of 1000...
+bound: 183 (current maximum 186)
+
+pass 275 of 1000...
+bound: 181 (current maximum 186)
+
+pass 276 of 1000...
+bound: 185 (current maximum 186)
+
+pass 277 of 1000...
+bound: 181 (current maximum 186)
+
+pass 278 of 1000...
+bound: 183 (current maximum 186)
+
+pass 279 of 1000...
+bound: 184 (current maximum 186)
+
+pass 280 of 1000...
+bound: 181 (current maximum 186)
+
+pass 281 of 1000...
+bound: 180 (current maximum 186)
+
+pass 282 of 1000...
+bound: 182 (current maximum 186)
+
+pass 283 of 1000...
+bound: 179 (current maximum 186)
+
+pass 284 of 1000...
+bound: 182 (current maximum 186)
+
+pass 285 of 1000...
+bound: 186 (current maximum 186)
+
+pass 286 of 1000...
+bound: 182 (current maximum 186)
+
+pass 287 of 1000...
+bound: 181 (current maximum 186)
+
+pass 288 of 1000...
+bound: 182 (current maximum 186)
+
+pass 289 of 1000...
+bound: 181 (current maximum 186)
+
+pass 290 of 1000...
+bound: 178 (current maximum 186)
+
+pass 291 of 1000...
+bound: 184 (current maximum 186)
+
+pass 292 of 1000...
+bound: 181 (current maximum 186)
+
+pass 293 of 1000...
+bound: 182 (current maximum 186)
+
+pass 294 of 1000...
+bound: 183 (current maximum 186)
+
+pass 295 of 1000...
+bound: 181 (current maximum 186)
+
+pass 296 of 1000...
+bound: 182 (current maximum 186)
+
+pass 297 of 1000...
+bound: 185 (current maximum 186)
+
+pass 298 of 1000...
+bound: 183 (current maximum 186)
+
+pass 299 of 1000...
+bound: 181 (current maximum 186)
+
+pass 300 of 1000...
+bound: 182 (current maximum 186)
+
+pass 301 of 1000...
+bound: 183 (current maximum 186)
+
+pass 302 of 1000...
+bound: 181 (current maximum 186)
+
+pass 303 of 1000...
+bound: 179 (current maximum 186)
+
+pass 304 of 1000...
+bound: 181 (current maximum 186)
+
+pass 305 of 1000...
+bound: 182 (current maximum 186)
+
+pass 306 of 1000...
+bound: 182 (current maximum 186)
+
+pass 307 of 1000...
+bound: 181 (current maximum 186)
+
+pass 308 of 1000...
+bound: 179 (current maximum 186)
+
+pass 309 of 1000...
+bound: 185 (current maximum 186)
+
+pass 310 of 1000...
+bound: 178 (current maximum 186)
+
+pass 311 of 1000...
+bound: 178 (current maximum 186)
+
+pass 312 of 1000...
+bound: 181 (current maximum 186)
+
+pass 313 of 1000...
+bound: 181 (current maximum 186)
+
+pass 314 of 1000...
+bound: 181 (current maximum 186)
+
+pass 315 of 1000...
+bound: 183 (current maximum 186)
+
+pass 316 of 1000...
+bound: 183 (current maximum 186)
+
+pass 317 of 1000...
+bound: 183 (current maximum 186)
+
+pass 318 of 1000...
+bound: 182 (current maximum 186)
+
+pass 319 of 1000...
+bound: 181 (current maximum 186)
+
+pass 320 of 1000...
+bound: 181 (current maximum 186)
+
+pass 321 of 1000...
+bound: 180 (current maximum 186)
+
+pass 322 of 1000...
+bound: 181 (current maximum 186)
+
+pass 323 of 1000...
+bound: 182 (current maximum 186)
+
+pass 324 of 1000...
+bound: 183 (current maximum 186)
+
+pass 325 of 1000...
+bound: 179 (current maximum 186)
+
+pass 326 of 1000...
+bound: 181 (current maximum 186)
+
+pass 327 of 1000...
+bound: 180 (current maximum 186)
+
+pass 328 of 1000...
+bound: 180 (current maximum 186)
+
+pass 329 of 1000...
+bound: 183 (current maximum 186)
+
+pass 330 of 1000...
+bound: 180 (current maximum 186)
+
+pass 331 of 1000...
+bound: 182 (current maximum 186)
+
+pass 332 of 1000...
+bound: 181 (current maximum 186)
+
+pass 333 of 1000...
+bound: 182 (current maximum 186)
+
+pass 334 of 1000...
+bound: 178 (current maximum 186)
+
+pass 335 of 1000...
+bound: 180 (current maximum 186)
+
+pass 336 of 1000...
+bound: 180 (current maximum 186)
+
+pass 337 of 1000...
+bound: 182 (current maximum 186)
+
+pass 338 of 1000...
+bound: 180 (current maximum 186)
+
+pass 339 of 1000...
+bound: 181 (current maximum 186)
+
+pass 340 of 1000...
+bound: 183 (current maximum 186)
+
+pass 341 of 1000...
+bound: 182 (current maximum 186)
+
+pass 342 of 1000...
+bound: 183 (current maximum 186)
+
+pass 343 of 1000...
+bound: 183 (current maximum 186)
+
+pass 344 of 1000...
+bound: 181 (current maximum 186)
+
+pass 345 of 1000...
+bound: 179 (current maximum 186)
+
+pass 346 of 1000...
+bound: 182 (current maximum 186)
+
+pass 347 of 1000...
+bound: 180 (current maximum 186)
+
+pass 348 of 1000...
+bound: 181 (current maximum 186)
+
+pass 349 of 1000...
+bound: 180 (current maximum 186)
+
+pass 350 of 1000...
+bound: 181 (current maximum 186)
+
+pass 351 of 1000...
+bound: 180 (current maximum 186)
+
+pass 352 of 1000...
+bound: 183 (current maximum 186)
+
+pass 353 of 1000...
+bound: 179 (current maximum 186)
+
+pass 354 of 1000...
+bound: 181 (current maximum 186)
+
+pass 355 of 1000...
+bound: 181 (current maximum 186)
+
+pass 356 of 1000...
+bound: 181 (current maximum 186)
+
+pass 357 of 1000...
+bound: 181 (current maximum 186)
+
+pass 358 of 1000...
+bound: 181 (current maximum 186)
+
+pass 359 of 1000...
+bound: 182 (current maximum 186)
+
+pass 360 of 1000...
+bound: 182 (current maximum 186)
+
+pass 361 of 1000...
+bound: 182 (current maximum 186)
+
+pass 362 of 1000...
+bound: 181 (current maximum 186)
+
+pass 363 of 1000...
+bound: 180 (current maximum 186)
+
+pass 364 of 1000...
+bound: 182 (current maximum 186)
+
+pass 365 of 1000...
+bound: 184 (current maximum 186)
+
+pass 366 of 1000...
+bound: 182 (current maximum 186)
+
+pass 367 of 1000...
+bound: 179 (current maximum 186)
+
+pass 368 of 1000...
+bound: 183 (current maximum 186)
+
+pass 369 of 1000...
+bound: 180 (current maximum 186)
+
+pass 370 of 1000...
+bound: 183 (current maximum 186)
+
+pass 371 of 1000...
+bound: 182 (current maximum 186)
+
+pass 372 of 1000...
+bound: 182 (current maximum 186)
+
+pass 373 of 1000...
+bound: 184 (current maximum 186)
+
+pass 374 of 1000...
+bound: 179 (current maximum 186)
+
+pass 375 of 1000...
+bound: 183 (current maximum 186)
+
+pass 376 of 1000...
+bound: 183 (current maximum 186)
+
+pass 377 of 1000...
+bound: 182 (current maximum 186)
+
+pass 378 of 1000...
+bound: 181 (current maximum 186)
+
+pass 379 of 1000...
+bound: 181 (current maximum 186)
+
+pass 380 of 1000...
+bound: 181 (current maximum 186)
+
+pass 381 of 1000...
+bound: 185 (current maximum 186)
+
+pass 382 of 1000...
+bound: 182 (current maximum 186)
+
+pass 383 of 1000...
+bound: 184 (current maximum 186)
+
+pass 384 of 1000...
+bound: 181 (current maximum 186)
+
+pass 385 of 1000...
+bound: 183 (current maximum 186)
+
+pass 386 of 1000...
+bound: 181 (current maximum 186)
+
+pass 387 of 1000...
+bound: 183 (current maximum 186)
+
+pass 388 of 1000...
+bound: 180 (current maximum 186)
+
+pass 389 of 1000...
+bound: 181 (current maximum 186)
+
+pass 390 of 1000...
+bound: 183 (current maximum 186)
+
+pass 391 of 1000...
+bound: 183 (current maximum 186)
+
+pass 392 of 1000...
+bound: 181 (current maximum 186)
+
+pass 393 of 1000...
+bound: 181 (current maximum 186)
+
+pass 394 of 1000...
+bound: 182 (current maximum 186)
+
+pass 395 of 1000...
+bound: 185 (current maximum 186)
+
+pass 396 of 1000...
+bound: 185 (current maximum 186)
+
+pass 397 of 1000...
+bound: 185 (current maximum 186)
+
+pass 398 of 1000...
+bound: 181 (current maximum 186)
+
+pass 399 of 1000...
+bound: 182 (current maximum 186)
+
+pass 400 of 1000...
+bound: 179 (current maximum 186)
+
+pass 401 of 1000...
+bound: 180 (current maximum 186)
+
+pass 402 of 1000...
+bound: 182 (current maximum 186)
+
+pass 403 of 1000...
+bound: 184 (current maximum 186)
+
+pass 404 of 1000...
+bound: 180 (current maximum 186)
+
+pass 405 of 1000...
+bound: 180 (current maximum 186)
+
+pass 406 of 1000...
+bound: 184 (current maximum 186)
+
+pass 407 of 1000...
+bound: 181 (current maximum 186)
+
+pass 408 of 1000...
+bound: 180 (current maximum 186)
+
+pass 409 of 1000...
+bound: 182 (current maximum 186)
+
+pass 410 of 1000...
+bound: 181 (current maximum 186)
+
+pass 411 of 1000...
+bound: 184 (current maximum 186)
+
+pass 412 of 1000...
+bound: 180 (current maximum 186)
+
+pass 413 of 1000...
+bound: 184 (current maximum 186)
+
+pass 414 of 1000...
+bound: 182 (current maximum 186)
+
+pass 415 of 1000...
+bound: 180 (current maximum 186)
+
+pass 416 of 1000...
+bound: 181 (current maximum 186)
+
+pass 417 of 1000...
+bound: 182 (current maximum 186)
+
+pass 418 of 1000...
+bound: 182 (current maximum 186)
+
+pass 419 of 1000...
+bound: 181 (current maximum 186)
+
+pass 420 of 1000...
+bound: 183 (current maximum 186)
+
+pass 421 of 1000...
+bound: 180 (current maximum 186)
+
+pass 422 of 1000...
+bound: 178 (current maximum 186)
+
+pass 423 of 1000...
+bound: 179 (current maximum 186)
+
+pass 424 of 1000...
+bound: 181 (current maximum 186)
+
+pass 425 of 1000...
+bound: 178 (current maximum 186)
+
+pass 426 of 1000...
+bound: 182 (current maximum 186)
+
+pass 427 of 1000...
+bound: 182 (current maximum 186)
+
+pass 428 of 1000...
+bound: 179 (current maximum 186)
+
+pass 429 of 1000...
+bound: 181 (current maximum 186)
+
+pass 430 of 1000...
+bound: 183 (current maximum 186)
+
+pass 431 of 1000...
+bound: 183 (current maximum 186)
+
+pass 432 of 1000...
+bound: 184 (current maximum 186)
+
+pass 433 of 1000...
+bound: 182 (current maximum 186)
+
+pass 434 of 1000...
+bound: 179 (current maximum 186)
+
+pass 435 of 1000...
+bound: 182 (current maximum 186)
+
+pass 436 of 1000...
+bound: 179 (current maximum 186)
+
+pass 437 of 1000...
+bound: 180 (current maximum 186)
+
+pass 438 of 1000...
+bound: 183 (current maximum 186)
+
+pass 439 of 1000...
+bound: 179 (current maximum 186)
+
+pass 440 of 1000...
+bound: 182 (current maximum 186)
+
+pass 441 of 1000...
+bound: 184 (current maximum 186)
+
+pass 442 of 1000...
+bound: 181 (current maximum 186)
+
+pass 443 of 1000...
+bound: 182 (current maximum 186)
+
+pass 444 of 1000...
+bound: 182 (current maximum 186)
+
+pass 445 of 1000...
+bound: 178 (current maximum 186)
+
+pass 446 of 1000...
+bound: 181 (current maximum 186)
+
+pass 447 of 1000...
+bound: 181 (current maximum 186)
+
+pass 448 of 1000...
+bound: 182 (current maximum 186)
+
+pass 449 of 1000...
+bound: 181 (current maximum 186)
+
+pass 450 of 1000...
+bound: 182 (current maximum 186)
+
+pass 451 of 1000...
+bound: 183 (current maximum 186)
+
+pass 452 of 1000...
+bound: 182 (current maximum 186)
+
+pass 453 of 1000...
+bound: 180 (current maximum 186)
+
+pass 454 of 1000...
+bound: 182 (current maximum 186)
+
+pass 455 of 1000...
+bound: 182 (current maximum 186)
+
+pass 456 of 1000...
+bound: 181 (current maximum 186)
+
+pass 457 of 1000...
+bound: 181 (current maximum 186)
+
+pass 458 of 1000...
+bound: 179 (current maximum 186)
+
+pass 459 of 1000...
+bound: 179 (current maximum 186)
+
+pass 460 of 1000...
+bound: 184 (current maximum 186)
+
+pass 461 of 1000...
+bound: 184 (current maximum 186)
+
+pass 462 of 1000...
+bound: 178 (current maximum 186)
+
+pass 463 of 1000...
+bound: 183 (current maximum 186)
+
+pass 464 of 1000...
+bound: 183 (current maximum 186)
+
+pass 465 of 1000...
+bound: 183 (current maximum 186)
+
+pass 466 of 1000...
+bound: 180 (current maximum 186)
+
+pass 467 of 1000...
+bound: 184 (current maximum 186)
+
+pass 468 of 1000...
+bound: 181 (current maximum 186)
+
+pass 469 of 1000...
+bound: 185 (current maximum 186)
+
+pass 470 of 1000...
+bound: 180 (current maximum 186)
+
+pass 471 of 1000...
+bound: 182 (current maximum 186)
+
+pass 472 of 1000...
+bound: 183 (current maximum 186)
+
+pass 473 of 1000...
+bound: 180 (current maximum 186)
+
+pass 474 of 1000...
+bound: 185 (current maximum 186)
+
+pass 475 of 1000...
+bound: 180 (current maximum 186)
+
+pass 476 of 1000...
+bound: 180 (current maximum 186)
+
+pass 477 of 1000...
+bound: 180 (current maximum 186)
+
+pass 478 of 1000...
+bound: 185 (current maximum 186)
+
+pass 479 of 1000...
+bound: 182 (current maximum 186)
+
+pass 480 of 1000...
+bound: 182 (current maximum 186)
+
+pass 481 of 1000...
+bound: 180 (current maximum 186)
+
+pass 482 of 1000...
+bound: 182 (current maximum 186)
+
+pass 483 of 1000...
+bound: 184 (current maximum 186)
+
+pass 484 of 1000...
+bound: 183 (current maximum 186)
+
+pass 485 of 1000...
+bound: 180 (current maximum 186)
+
+pass 486 of 1000...
+bound: 179 (current maximum 186)
+
+pass 487 of 1000...
+bound: 182 (current maximum 186)
+
+pass 488 of 1000...
+bound: 182 (current maximum 186)
+
+pass 489 of 1000...
+bound: 185 (current maximum 186)
+
+pass 490 of 1000...
+bound: 181 (current maximum 186)
+
+pass 491 of 1000...
+bound: 180 (current maximum 186)
+
+pass 492 of 1000...
+bound: 182 (current maximum 186)
+
+pass 493 of 1000...
+bound: 180 (current maximum 186)
+
+pass 494 of 1000...
+bound: 181 (current maximum 186)
+
+pass 495 of 1000...
+bound: 184 (current maximum 186)
+
+pass 496 of 1000...
+bound: 183 (current maximum 186)
+
+pass 497 of 1000...
+bound: 181 (current maximum 186)
+
+pass 498 of 1000...
+bound: 184 (current maximum 186)
+
+pass 499 of 1000...
+bound: 184 (current maximum 186)
+
+pass 500 of 1000...
+bound: 181 (current maximum 186)
+
+pass 501 of 1000...
+bound: 182 (current maximum 186)
+
+pass 502 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 503 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 504 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 505 of 1000...
+bound: 179 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 506 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 507 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 508 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 509 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 510 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 511 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 512 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 513 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 514 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 515 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 516 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 517 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 518 of 1000...
+bound: 178 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 519 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 520 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 521 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 522 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 523 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 524 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 525 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 526 of 1000...
+bound: 184 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 527 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 528 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 529 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 530 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 531 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 532 of 1000...
+bound: 184 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 533 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 534 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 535 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 536 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 537 of 1000...
+bound: 184 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 538 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 539 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 540 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 541 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 542 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 543 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 544 of 1000...
+bound: 186 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 545 of 1000...
+bound: 185 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 546 of 1000...
+bound: 185 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 547 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 548 of 1000...
+bound: 184 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 549 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 550 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 551 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 552 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 553 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 554 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 555 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 556 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 557 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 558 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 559 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 560 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 561 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 562 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 563 of 1000...
+bound: 179 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 564 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 565 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 566 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 567 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 568 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 569 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 570 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 571 of 1000...
+bound: 179 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 572 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 573 of 1000...
+bound: 179 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 574 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 575 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 576 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 577 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 578 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 579 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 580 of 1000...
+bound: 185 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 581 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 582 of 1000...
+bound: 179 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 583 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 584 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 585 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 586 of 1000...
+bound: 184 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 587 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 588 of 1000...
+bound: 186 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 589 of 1000...
+bound: 184 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 590 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 591 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 592 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 593 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 594 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 595 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 596 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 597 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 598 of 1000...
+bound: 184 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 599 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 600 of 1000...
+bound: 184 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 601 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 602 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 603 of 1000...
+bound: 179 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 604 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 605 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 606 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 607 of 1000...
+bound: 184 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 608 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 609 of 1000...
+bound: 185 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 610 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 611 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 612 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 613 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 614 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 615 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 616 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 617 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 618 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 619 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 620 of 1000...
+bound: 184 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 621 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 622 of 1000...
+bound: 185 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 623 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 624 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 625 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 626 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 627 of 1000...
+bound: 185 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 628 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 629 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 630 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 631 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 632 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 633 of 1000...
+bound: 178 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 634 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 635 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 636 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 637 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 638 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 639 of 1000...
+bound: 186 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 640 of 1000...
+bound: 179 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 641 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 642 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 643 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 644 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 645 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 646 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 647 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 648 of 1000...
+bound: 185 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 649 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 650 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 651 of 1000...
+bound: 178 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 652 of 1000...
+bound: 185 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 653 of 1000...
+bound: 179 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 654 of 1000...
+bound: 184 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 655 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 656 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 657 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 658 of 1000...
+bound: 184 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 659 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 660 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 661 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 662 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 663 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 664 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 665 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 666 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 667 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 668 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 669 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 670 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 671 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 672 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 673 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 674 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 675 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 676 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 677 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 678 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 679 of 1000...
+bound: 179 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 680 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 681 of 1000...
+bound: 179 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 682 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 683 of 1000...
+bound: 184 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 684 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 685 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 686 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 687 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 688 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 689 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 690 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 691 of 1000...
+bound: 178 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 692 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 693 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 694 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 695 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 696 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 697 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 698 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 699 of 1000...
+bound: 184 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 700 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 701 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 702 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 703 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 704 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 705 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 706 of 1000...
+bound: 184 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 707 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 708 of 1000...
+bound: 184 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 709 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 710 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 711 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 712 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 713 of 1000...
+bound: 184 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 714 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 715 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 716 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 717 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 718 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 719 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 720 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 721 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 722 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 723 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 724 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 725 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 726 of 1000...
+bound: 186 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 727 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 728 of 1000...
+bound: 179 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 729 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 730 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 731 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 732 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 733 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 734 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 735 of 1000...
+bound: 184 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 736 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 737 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 738 of 1000...
+bound: 184 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 739 of 1000...
+bound: 184 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 740 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 741 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 742 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 743 of 1000...
+bound: 179 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 744 of 1000...
+bound: 177 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 745 of 1000...
+bound: 185 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 746 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 747 of 1000...
+bound: 179 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 748 of 1000...
+bound: 180 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 749 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 750 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 751 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 752 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 753 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 754 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 755 of 1000...
+bound: 178 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 756 of 1000...
+bound: 184 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 757 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 758 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 759 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 760 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 761 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 762 of 1000...
+bound: 179 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 763 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 764 of 1000...
+bound: 183 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 765 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 766 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 767 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 768 of 1000...
+bound: 181 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 769 of 1000...
+bound: 182 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 770 of 1000...
+bound: 184 (current maximum 186)
+
+updated initial partition - new bound: 143
+
+pass 771 of 1000...
+bound: 187 new maximum!
+
+updated initial partition - new bound: 143
+
+pass 772 of 1000...
+bound: 179 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 773 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 774 of 1000...
+bound: 180 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 775 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 776 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 777 of 1000...
+bound: 184 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 778 of 1000...
+bound: 184 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 779 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 780 of 1000...
+bound: 184 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 781 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 782 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 783 of 1000...
+bound: 184 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 784 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 785 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 786 of 1000...
+bound: 180 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 787 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 788 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 789 of 1000...
+bound: 179 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 790 of 1000...
+bound: 180 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 791 of 1000...
+bound: 185 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 792 of 1000...
+bound: 184 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 793 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 794 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 795 of 1000...
+bound: 180 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 796 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 797 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 798 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 799 of 1000...
+bound: 179 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 800 of 1000...
+bound: 184 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 801 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 802 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 803 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 804 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 805 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 806 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 807 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 808 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 809 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 810 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 811 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 812 of 1000...
+bound: 180 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 813 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 814 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 815 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 816 of 1000...
+bound: 179 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 817 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 818 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 819 of 1000...
+bound: 180 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 820 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 821 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 822 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 823 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 824 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 825 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 826 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 827 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 828 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 829 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 830 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 831 of 1000...
+bound: 179 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 832 of 1000...
+bound: 179 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 833 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 834 of 1000...
+bound: 185 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 835 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 836 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 837 of 1000...
+bound: 180 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 838 of 1000...
+bound: 180 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 839 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 840 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 841 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 842 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 843 of 1000...
+bound: 179 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 844 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 845 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 846 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 847 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 848 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 849 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 850 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 851 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 852 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 853 of 1000...
+bound: 184 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 854 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 855 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 856 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 857 of 1000...
+bound: 184 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 858 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 859 of 1000...
+bound: 186 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 860 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 861 of 1000...
+bound: 179 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 862 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 863 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 864 of 1000...
+bound: 180 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 865 of 1000...
+bound: 185 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 866 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 867 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 868 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 869 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 870 of 1000...
+bound: 184 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 871 of 1000...
+bound: 184 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 872 of 1000...
+bound: 180 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 873 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 874 of 1000...
+bound: 180 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 875 of 1000...
+bound: 180 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 876 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 877 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 878 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 879 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 880 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 881 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 882 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 883 of 1000...
+bound: 180 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 884 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 885 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 886 of 1000...
+bound: 180 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 887 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 888 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 889 of 1000...
+bound: 180 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 890 of 1000...
+bound: 180 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 891 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 892 of 1000...
+bound: 185 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 893 of 1000...
+bound: 179 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 894 of 1000...
+bound: 180 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 895 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 896 of 1000...
+bound: 184 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 897 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 898 of 1000...
+bound: 184 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 899 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 900 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 901 of 1000...
+bound: 184 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 902 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 903 of 1000...
+bound: 180 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 904 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 905 of 1000...
+bound: 184 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 906 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 907 of 1000...
+bound: 180 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 908 of 1000...
+bound: 185 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 909 of 1000...
+bound: 180 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 910 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 911 of 1000...
+bound: 180 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 912 of 1000...
+bound: 180 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 913 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 914 of 1000...
+bound: 186 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 915 of 1000...
+bound: 184 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 916 of 1000...
+bound: 180 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 917 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 918 of 1000...
+bound: 184 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 919 of 1000...
+bound: 180 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 920 of 1000...
+bound: 179 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 921 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 922 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 923 of 1000...
+bound: 180 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 924 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 925 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 926 of 1000...
+bound: 180 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 927 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 928 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 929 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 930 of 1000...
+bound: 180 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 931 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 932 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 933 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 934 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 935 of 1000...
+bound: 184 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 936 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 937 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 938 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 939 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 940 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 941 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 942 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 943 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 944 of 1000...
+bound: 184 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 945 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 946 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 947 of 1000...
+bound: 184 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 948 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 949 of 1000...
+bound: 179 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 950 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 951 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 952 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 953 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 954 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 955 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 956 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 957 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 958 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 959 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 960 of 1000...
+bound: 184 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 961 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 962 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 963 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 964 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 965 of 1000...
+bound: 180 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 966 of 1000...
+bound: 180 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 967 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 968 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 969 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 970 of 1000...
+bound: 179 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 971 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 972 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 973 of 1000...
+bound: 180 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 974 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 975 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 976 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 977 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 978 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 979 of 1000...
+bound: 180 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 980 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 981 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 982 of 1000...
+bound: 179 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 983 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 984 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 985 of 1000...
+bound: 185 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 986 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 987 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 988 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 989 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 990 of 1000...
+bound: 179 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 991 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 992 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 993 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 994 of 1000...
+bound: 179 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 995 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 996 of 1000...
+bound: 183 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 997 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 998 of 1000...
+bound: 181 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 999 of 1000...
+bound: 182 (current maximum 187)
+
+updated initial partition - new bound: 143
+
+pass 1000 of 1000...
+bound: 181 (current maximum 187)
+
+distribution of max bounds
+======================================
+
+	bound: 177 - frequency 0.005
+	bound: 178 - frequency 0.022
+	bound: 179 - frequency 0.069
+	bound: 180 - frequency 0.142
+	bound: 181 - frequency 0.229
+	bound: 182 - frequency 0.248
+	bound: 183 - frequency 0.156
+	bound: 184 - frequency 0.081
+	bound: 185 - frequency 0.036
+	bound: 186 - frequency 0.011
+	bound: 187 - frequency 0.001
+
+======================================
+
+Error: argument "upper" is not a string

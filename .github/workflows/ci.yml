@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {cc: gcc-13, cxx: g++-13, debug: "OFF"}
+          - {cc: gcc-14, cxx: g++-14, debug: "OFF"}
+          - {cc: clang, cxx: clang++, debug: "OFF"}
+          - {cc: gcc-14, cxx: g++-14, debug: "ON"}
+    name: ${{ matrix.cc }} DEBUG=${{ matrix.debug }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure
+        run: cmake -S . -B build -DDEBUG=${{ matrix.debug }}
+        env:
+          CC: ${{ matrix.cc }}
+          CXX: ${{ matrix.cxx }}
+      - name: Build
+        run: cmake --build build -j
+      - name: Test
+        run: ctest --test-dir build --output-on-failure
