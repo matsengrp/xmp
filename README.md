@@ -31,8 +31,11 @@ Vincent Moulton:
 It applies the Partition Theorem of Hendy, Foulds and Penny (1980): the sum of
 the exact MP scores of the parts of any column partition is a lower bound on
 the MP score. `mms` version 1.5 (2006) is a C++ program. Its source headers
-name Glenn Conner as author, and one file names Tim White. The mms sources
-carry no license statement. Pierson et al.
+name Glenn Conner as author, and one file names Tim White. The original
+sources carry no license statement. Glenn Conner wrote `mms` as a summer
+student in Barbara Holland's group. On 2026-12-09 Barbara Holland agreed to
+the release of the updated code under the MIT license (`mms/LICENSE`). Glenn
+Conner could not be reached. Pierson et al.
 (2006, <https://doi.org/10.1093/molbev/msl063>) used a rewritten, faster
 MinMax Squeeze program for 127 mtDNA genomes.
 

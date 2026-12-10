@@ -26,6 +26,7 @@
   in `data/` are CRLF; strip `\r` first.
 - It reads `-` and each IUPAC code as its own state. Use
   `tests/strip_acgt.py` for a bound on the gaps-as-missing score.
-- With `tree=`, it always exits with status 1 after printing its results.
-- The `mms` branch holds its sources. Do not push it until the license
-  question is settled (see README.md, Lineage).
+- With `upper=` or `tree=` (which sets `upper`), it exits with status 1
+  after printing its results (`argument "upper" is not a string`).
+- One pass on 4,000 variable sites and 243 taxa takes about 2.5 h; the
+  time grows as about (variable sites)^2.2.
