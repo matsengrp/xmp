@@ -31,7 +31,11 @@ int main(int argc, char **argv) {
 
 	// Before anything else prints: a DEBUG build lists its compile-time switches early.
 	if (argc == 2 && strcmp(argv[1], "--version") == 0) {
-		printf("fastdnamp 1.1 (%s)\n", XMP_GIT_SHA);
+#ifdef DEBUG
+		printf("fastdnamp 1.1 (%s) %s DEBUG\n", XMP_GIT_SHA, XMP_BUILD_TYPE);
+#else
+		printf("fastdnamp 1.1 (%s) %s\n", XMP_GIT_SHA, XMP_BUILD_TYPE);
+#endif
 		return 0;
 	}
 

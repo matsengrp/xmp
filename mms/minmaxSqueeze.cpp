@@ -92,7 +92,7 @@ int main(int argc, char **argv)
 	CPhylipAlignment *pAlignment;
 	
 	if (argc == 2 && std::string(argv[1]) == "--version") {
-		std::cout << "mms 1.5 (" << XMP_GIT_SHA << ")" << std::endl;
+		std::cout << "mms 1.5 (" << XMP_GIT_SHA << ") " << XMP_BUILD_TYPE << std::endl;
 		return 0;
 	}
 	readArguments(argc, argv);	//read in command line arguments

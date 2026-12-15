@@ -14,7 +14,9 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 
 # ---------------------------------------------------------------------------
 # `fastdnamp --version` and `mms --version` print the git SHA of the checkout,
-# captured here at configure time. A build configured before a `git pull`
+# captured here at configure time, and the build type (`Release`, `Debug`...),
+# since a pipeline that records run times must not accept a debug build.
+# fastdnamp also adds `DEBUG` when built with -DDEBUG=ON. A build configured before a `git pull`
 # reports the old SHA, so reconfigure after pulling. Outside a git checkout
 # (a tarball) the SHA is "unknown", unless -DXMP_GIT_SHA=<sha> sets it.
 # ---------------------------------------------------------------------------
@@ -28,7 +30,7 @@ if(NOT DEFINED XMP_GIT_SHA)
     set(XMP_GIT_SHA unknown)
   endif()
 endif()
-add_compile_definitions(XMP_GIT_SHA="${XMP_GIT_SHA}")
+add_compile_definitions(XMP_GIT_SHA="${XMP_GIT_SHA}" XMP_BUILD_TYPE="${CMAKE_BUILD_TYPE}")
 
 # ---------------------------------------------------------------------------
 # Compile-time switches, written into switches.h. The defaults are those of the
@@ -148,6 +150,6 @@ add_test(NAME golden_xmp
 add_test(NAME golden_mms
   COMMAND ${CMAKE_CURRENT_SOURCE_DIR}/tests/run_golden.sh mms $<TARGET_FILE:mms>)
 add_test(NAME version_fastdnamp COMMAND $<TARGET_FILE:fastdnamp> --version)
-set_tests_properties(version_fastdnamp PROPERTIES PASS_REGULAR_EXPRESSION "^fastdnamp 1\\.1 \\(([0-9a-f]+|unknown)\\)")
+set_tests_properties(version_fastdnamp PROPERTIES PASS_REGULAR_EXPRESSION "^fastdnamp 1\\.1 \\(([0-9a-f]+|unknown)\\) [A-Za-z]+")
 add_test(NAME version_mms COMMAND $<TARGET_FILE:mms> --version)
-set_tests_properties(version_mms PROPERTIES PASS_REGULAR_EXPRESSION "^mms 1\\.5 \\(([0-9a-f]+|unknown)\\)")
+set_tests_properties(version_mms PROPERTIES PASS_REGULAR_EXPRESSION "^mms 1\\.5 \\(([0-9a-f]+|unknown)\\) [A-Za-z]+")
