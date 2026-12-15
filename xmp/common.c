@@ -181,10 +181,6 @@ int ProcessCmdLineArgs(int argc, char **argv, struct TreeData *td, char **pInFil
 				break;
 				
 			case '-':		// Extended option
-				if (strcmp(argv[i] + 2, "version") == 0) {
-					printf("fastdnamp 1.1 (%s)\n", XMP_GIT_SHA);
-					exit(0);
-				}
 				if (ProcessBooleanExtOption(argv[i] + 2, "displaynewbounds", &td->options, OPT_DISPLAYNEWBOUNDS)) break;
 				if (ProcessBooleanExtOption(argv[i] + 2, "displaynewtrees", &td->options, OPT_DISPLAYNEWTREES)) break;
 				if (ProcessUnsignedExtOption(argv[i] + 2, "updatesecs", &td->updateIntervalSecs)) break;
