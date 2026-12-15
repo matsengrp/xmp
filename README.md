@@ -90,7 +90,14 @@ cmake --build build
 ctest --test-dir build
 ```
 
-This makes `build/fastdnamp` and `build/mms`. CMake options for `fastdnamp`:
+This makes `build/fastdnamp` and `build/mms`. Each prints its version and the
+git SHA of the checkout and the build type with `--version`, for example
+`mms 1.5 (f5fdd3b) Release`; a fastdnamp built with `-DDEBUG=ON` adds `DEBUG`.
+CMake records the SHA when it configures the build, so reconfigure after a
+`git pull`. A build from a tarball reports `unknown` unless you configure it
+with `-DXMP_GIT_SHA=<sha>`.
+
+CMake options for `fastdnamp`:
 
 | option | default | effect |
 |---|---|---|

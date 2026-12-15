@@ -2,8 +2,8 @@
 
 ## Tests
 
-- `ctest --test-dir build` runs `golden_xmp` (about 1 s) and `golden_mms`
-  (about 32 s).
+- `ctest --test-dir build` runs `golden_xmp` (about 1 s), `golden_mms`
+  (about 32 s) and the two `version_*` checks (instant).
 - To regenerate the golden outputs:
   `tests/run_golden.sh xmp build/fastdnamp tests/golden`, and the same with
   `mms build/mms`.

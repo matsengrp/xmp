@@ -13,6 +13,26 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
 # ---------------------------------------------------------------------------
+# `fastdnamp --version` and `mms --version` print the git SHA of the checkout,
+# captured here at configure time, and the build type (`Release`, `Debug`...),
+# since a pipeline that records run times must not accept a debug build.
+# fastdnamp also adds `DEBUG` when built with -DDEBUG=ON. A build configured before a `git pull`
+# reports the old SHA, so reconfigure after pulling. Outside a git checkout
+# (a tarball) the SHA is "unknown", unless -DXMP_GIT_SHA=<sha> sets it.
+# ---------------------------------------------------------------------------
+if(NOT DEFINED XMP_GIT_SHA)
+  execute_process(
+    COMMAND git rev-parse --short=7 HEAD
+    WORKING_DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR}
+    OUTPUT_VARIABLE XMP_GIT_SHA OUTPUT_STRIP_TRAILING_WHITESPACE
+    ERROR_QUIET RESULT_VARIABLE git_result)
+  if(NOT git_result EQUAL 0 OR XMP_GIT_SHA STREQUAL "")
+    set(XMP_GIT_SHA unknown)
+  endif()
+endif()
+add_compile_definitions(XMP_GIT_SHA="${XMP_GIT_SHA}" XMP_BUILD_TYPE="${CMAKE_BUILD_TYPE}")
+
+# ---------------------------------------------------------------------------
 # Compile-time switches, written into switches.h. The defaults are those of the
 # baseline build in tests/README.md, except DEBUG, which is now off. Both
 # settings of DEBUG give the same trees and scores.
@@ -129,3 +149,7 @@ add_test(NAME golden_xmp
   COMMAND ${CMAKE_CURRENT_SOURCE_DIR}/tests/run_golden.sh xmp $<TARGET_FILE:fastdnamp>)
 add_test(NAME golden_mms
   COMMAND ${CMAKE_CURRENT_SOURCE_DIR}/tests/run_golden.sh mms $<TARGET_FILE:mms>)
+add_test(NAME version_fastdnamp COMMAND $<TARGET_FILE:fastdnamp> --version)
+set_tests_properties(version_fastdnamp PROPERTIES PASS_REGULAR_EXPRESSION "^fastdnamp 1\\.1 \\(([0-9a-f]+|unknown)\\) [A-Za-z]+")
+add_test(NAME version_mms COMMAND $<TARGET_FILE:mms> --version)
+set_tests_properties(version_mms PROPERTIES PASS_REGULAR_EXPRESSION "^mms 1\\.5 \\(([0-9a-f]+|unknown)\\) [A-Za-z]+")

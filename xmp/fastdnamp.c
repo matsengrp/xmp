@@ -29,6 +29,16 @@ int main(int argc, char **argv) {
 	int rank, nProcs;
 #endif	// TARGETMULTI
 
+	// Before anything else prints: a DEBUG build lists its compile-time switches early.
+	if (argc == 2 && strcmp(argv[1], "--version") == 0) {
+#ifdef DEBUG
+		printf("fastdnamp 1.1 (%s) %s DEBUG\n", XMP_GIT_SHA, XMP_BUILD_TYPE);
+#else
+		printf("fastdnamp 1.1 (%s) %s\n", XMP_GIT_SHA, XMP_BUILD_TYPE);
+#endif
+		return 0;
+	}
+
 	td->startTime = GetTimeNow();
 
 #ifdef TARGETMULTI
